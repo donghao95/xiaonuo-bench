@@ -15,3 +15,15 @@
 ## 推荐通过 Harness Bus 调度
 
 配合开源项目 **[Harness Bus](https://github.com/leaveWhite9088/harness-bus)**（`@leavewhite9088/harness-bus`），你可以留在自己顺手的客户端里，由主代理直接调用对应模型的原厂原生 CLI 跑题、封包并自动交卷。详见 [AI-CONTRIBUTE.md](./AI-CONTRIBUTE.md)。
+
+## 维护者本地一键复核（统一官方评测机硬件口径）
+
+云端 GitHub Actions 负责第一道零膨胀门禁与自动初审；需要用作者本机统一硬件口径重跑复核，或将匿名包拉回本地衔接盲评与合榜时，只需一条命令：
+
+```bash
+# 只读复核（自动拉取 PR 清单、下载归档、验 SHA-256、在本机重跑合规审计与客观压测）
+python community/review_pr.py <PR编号>
+
+# 复核通过后顺便将双区匿名包还原到本地基准目录衔接盲评，并把本机复核结果公开回帖到 PR
+python community/review_pr.py <PR编号> --import-pack --post-comment
+```
