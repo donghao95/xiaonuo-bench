@@ -179,11 +179,19 @@ def audit_extracted_pack(pack_dir: Path, suite: dict) -> dict:
         try:
             for line in sf.read_text(encoding="utf-8", errors="ignore").splitlines():
                 obj = json.loads(line)
-                if isinstance(obj, dict):
-                    val = obj.get("model")
-                    if isinstance(val, str) and val.strip() and val.strip() not in seen_models:
-                        seen_models.add(val.strip())
-                        detected_models.append(val.strip())
+                if not isinstance(obj, dict):
+                    continue
+                sources = [obj]
+                if isinstance(obj.get("payload"), dict):
+                    sources.append(obj["payload"])
+                for src in sources:
+                    for field in ("model", "effort", "reasoning_effort", "model_provider"):
+                        val = src.get(field)
+                        if isinstance(val, str) and val.strip():
+                            tag = val.strip() if field == "model" else f"{field}={val.strip()}"
+                            if tag not in seen_models:
+                                seen_models.add(tag)
+                                detected_models.append(tag)
         except Exception:
             continue
 
