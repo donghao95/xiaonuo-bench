@@ -73,7 +73,12 @@ def _load_json(path: Path) -> Any:
 
 def _load_external_seeds(repo_root: Path) -> tuple[dict[str, int], dict[int, int]]:
     """如外部种子文件存在则加载映射（绝不打印明文种子）。"""
-    seeds_file = Path(os.environ.get("SR_SEEDS") or (repo_root.parent / ".sr-seeds" / "seeds.json"))
+    default_seeds = (
+        repo_root.parent.parent / ".sr-seeds" / "seeds.json"
+        if (repo_root.parent.parent / ".sr-seeds" / "seeds.json").is_file()
+        else repo_root.parent / ".sr-seeds" / "seeds.json"
+    )
+    seeds_file = Path(os.environ.get("SR_SEEDS") or default_seeds)
     if not seeds_file.is_file():
         return {}, {}
     try:

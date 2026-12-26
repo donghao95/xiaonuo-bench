@@ -16,6 +16,7 @@ import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import shutil
@@ -307,6 +308,15 @@ def try_objective_score(
     except Exception:
         help_text = ""
 
+    sub_env = os.environ.copy()
+    if suite["key"] == "silicon-rider" and not sub_env.get("SR_SEEDS"):
+        priv_seeds = REPO_ROOT / ".sr-seeds" / "seeds.json"
+        pub_seeds = HERE / "silicon-rider-seeds-123.json"
+        if priv_seeds.is_file():
+            sub_env["SR_SEEDS"] = str(priv_seeds)
+        elif pub_seeds.is_file():
+            sub_env["SR_SEEDS"] = str(pub_seeds)
+
     scores: list[float] = []
     last_breakdown: dict = {}
     excerpts: list[str] = []
@@ -322,6 +332,7 @@ def try_objective_score(
                 res = subprocess.run(
                     cmd,
                     cwd=str(suite_root),
+                    env=sub_env,
                     capture_output=True,
                     text=True,
                     timeout=900,

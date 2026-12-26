@@ -5,7 +5,7 @@
   "openSuites": [
     {
       "key": "creator-hub",
-      "dir": "creator-hub-xiaonuo",
+      "dir": "benchmarks/creator-hub-xiaonuo",
       "name": "创作者顾问工作台",
       "series": "frontend",
       "version": "1.0.0",
@@ -26,7 +26,7 @@
     },
     {
       "key": "global-settle",
-      "dir": "global-settle-xiaonuo",
+      "dir": "benchmarks/global-settle-xiaonuo",
       "name": "多国清结算与全球财资",
       "series": "backend",
       "version": "1.0.0",
@@ -48,7 +48,7 @@
     },
     {
       "key": "legacy-rescue",
-      "dir": "legacy-rescue-xiaonuo",
+      "dir": "benchmarks/legacy-rescue-xiaonuo",
       "name": "遗留救火 · 复杂暗病排障",
       "series": "fullstack",
       "version": "1.0.0",
@@ -68,7 +68,7 @@
     },
     {
       "key": "shield-turbo",
-      "dir": "shield-turbo-xiaonuo",
+      "dir": "benchmarks/shield-turbo-xiaonuo",
       "name": "疾风铁盾 · 性能压榨与安全加固",
       "series": "security",
       "version": "1.0.0",
@@ -89,7 +89,7 @@
     },
     {
       "key": "stream-forge",
-      "dir": "stream-forge-xiaonuo",
+      "dir": "benchmarks/stream-forge-xiaonuo",
       "name": "流铸中枢 · 异构数据摄取与异步处理",
       "series": "systems",
       "version": "1.0.0",
@@ -111,7 +111,7 @@
     },
     {
       "key": "silicon-rider",
-      "dir": "silicon-rider-xiaonuo",
+      "dir": "benchmarks/silicon-rider-xiaonuo",
       "name": "硅基骑手 · 动态外卖调度",
       "series": "agent",
       "version": "1.0.0",
@@ -121,7 +121,7 @@
       "estimatedMinutes": "30-60 分钟（串行跑完 1/2/3 号三局）",
       "quotaTier": "中高",
       "runtime": "Node.js 20+ 与 Python 3.11+（必须逐轮手动决策，严禁写代打脚本）",
-      "startCmd": "SR_SEEDS=../community/silicon-rider-seeds-123.json node tools/session.mjs start --model \"<模型标识>-s1\" --seed-index 1",
+      "startCmd": "SR_SEEDS=../../community/silicon-rider-seeds-123.json node tools/session.mjs start --model \"<模型标识>-s1\" --seed-index 1",
       "packCmd": "python src/scoring/judge_pack.py --model \"<模型标识>\"",
       "objectiveScript": "src/scoring/score_run.py",
       "forbiddenPaths": [
@@ -136,13 +136,13 @@
   "closedSuites": [
     {
       "key": "omnisync-ops",
-      "dir": "omnisync-ops-xiaonuo",
+      "dir": "benchmarks/omnisync-ops-xiaonuo",
       "name": "全渠同频 · 零售库存同步与救火",
       "reason": "暂不纳入第一批三方开放范围，后续批次再开放。"
     },
     {
       "key": "swarm-marshal",
-      "dir": "swarm-marshal-xiaonuo",
+      "dir": "benchmarks/swarm-marshal-xiaonuo",
       "name": "群智统帅 · 主控领导力评测",
       "reason": "需挂载 12 个固定弱模型工位，三方环境口径较难拉齐，后续再开放。"
     }

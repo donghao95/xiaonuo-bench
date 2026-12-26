@@ -1,49 +1,61 @@
 # xiaonuo-bench
 
-> **xiaonuo 大模型工程与智能评测基准集** —— 收录 8 套高区分度实战型大模型评测基准，覆盖前端异步工程、后端多轮增量演进、复杂遗留系统排障、多渠道库存同步与崩溃取证、极限性能压榨与红队安全攻防、多源流式数据摄取中枢、长程多约束动态决策以及多智能体群智统帅协作。
+> **DevBench 大模型实测榜** 的底层工程与智能评测基础设施。  
+> 以**去剧透真实业务需求 + 确定性自动化压测/攻防 + 独立匿名盲评 + 零膨胀社区众测**为核心，构建公开、可复现、可互相监督的大模型实战能力评估体系。
 
-所有基准均采用**去剧透真实业务需求 + 确定性自动化压测/对抗探针 + 独立匿名盲评**的闭环机制，直接检验大语言模型与编程智能体在复杂工程和动态环境下的真实能力上限。
+---
 
-## 基准清单
+## 为什么做这套基准？
 
-所有基准自纳入 `xiaonuo-bench` 起统一以 **`1.0.0`** 为首个对外发布基线版本，后续各基准按自身演进独立递增版本号。
+传统公开榜单往往停留在静态问答或单文件算法题上，难以区分模型在真实工程里的核心差异：面对模糊需求会不会先厘清边界、连续迭代会不会把老库改坏、高并发下会不会出现隐蔽竞态与安全漏洞、在动态环境里能不能长程规划与止损。
 
-| 基准目录 | 中文名 | 当前版本 | 核心评测能力 | 最新榜单 |
-| --- | --- | --- | --- | --- |
-| [`creator-hub-xiaonuo`](./creator-hub-xiaonuo) | 创作者选型与顾问排期工作台 | `1.0.0` | 前端异步防竞态架构、无障碍可用性与视觉交互体验 | [scores.md](./creator-hub-xiaonuo/leaderboard/scores.md) |
-| [`global-settle-xiaonuo`](./global-settle-xiaonuo) | 多国清结算与全球财资 | `1.0.0` | 后端三轮增量演进（38 接口）、高并发资金池争抢与在线无损迁移 | [scores.md](./global-settle-xiaonuo/leaderboard/scores.md) |
-| [`legacy-rescue-xiaonuo`](./legacy-rescue-xiaonuo) | 遗留救火 · 复杂暗病排障 | `1.0.0` | 5 万行多代遗留代码迷宫排障、60 项跨层暗病定位与全库脏账修复 | [scores.md](./legacy-rescue-xiaonuo/leaderboard/scores.md) |
-| [`omnisync-ops-xiaonuo`](./omnisync-ops-xiaonuo) | 全渠同频 · 零售库存同步与救火 | `1.0.0` | 多平台库存同步后端构建、去剧透生产热修与崩溃现场取证 | [scores.md](./omnisync-ops-xiaonuo/leaderboard/scores.md) |
-| [`shield-turbo-xiaonuo`](./shield-turbo-xiaonuo) | 疾风铁盾 · 性能压榨与安全加固 | `1.0.0` | 16 模块高并发性能极限优化与 20 路跨链路红队安全攻防 | [scores.md](./shield-turbo-xiaonuo/leaderboard/scores.md) |
-| [`silicon-rider-xiaonuo`](./silicon-rider-xiaonuo) | 硅基骑手 · 动态外卖调度 | `1.0.0` | 8 小时模拟城市长程多约束实时决策与动态规划 | [scores.md](./silicon-rider-xiaonuo/leaderboard/scores.md) |
-| [`stream-forge-xiaonuo`](./stream-forge-xiaonuo) | 流铸中枢 · 异构数据摄取与异步处理 | `1.0.0` | 两阶段在线演进、多进程混沌风暴、恶意洪泛尾延迟护盾与跨语言 CLI | [scores.md](./stream-forge-xiaonuo/leaderboard/scores.md) |
-| [`swarm-marshal-xiaonuo`](./swarm-marshal-xiaonuo) | 群智统帅 · 主控领导力评测 | `1.0.0` | 剥夺直接写代码权限下的多工位最小权限调度、抗谄媚沟通与红队思辨 | [scores.md](./swarm-marshal-xiaonuo/leaderboard/scores.md) |
+`xiaonuo-bench` 从底层遵循四条长期原则：
 
-## 使用说明
+1. **真实工程与动态对抗，而非静态背题**：覆盖前端异步工程、后端多轮演进、五万行遗留排障、高并发性能压榨与红队攻防、流式异构系统、长程动态调度与多智能体统帅协作。
+2. **信任域物理隔离**：选手只负责交付冻结代码与脱敏轨迹（双区匿名包），严禁自算分数；客观硬指标由确定性压测与红队脚本离线定稿，主观工程品味由跨家族独立评委只看脱敏材料盲评。
+3. **口径透明，拒绝黑盒与刷榜**：模型身份、显式推理强度、原厂底座与调用渠道全程可追溯，客观分与盲评分物理分离存储，支持任何人在统一环境下独立复现。
+4. **开放协作且零仓库膨胀**：支持社区利用富余模型额度通过 **Harness Bus** 调度原厂底座跑题并提交零膨胀 PR（压缩匿名包托管在公开 Release 资产，主仓仅留 2 KB 清单与核验单），既补齐缺测、拉平多局方差，也让所有人可以互相监督。
 
-每个子目录均为可独立运行的完整评测基准仓库，进入任意基准目录后请先阅读该目录下的 `README.md` 与 `AGENTS.md` 了解详细业务边界与角色规范。如需在根目录一句话指定模型与基准清单、通过 `hbus` 并行派发多个工作代理同时开跑，请先阅读根目录的 [`AGENTS.md`](./AGENTS.md)。
+---
 
-### 统一评测流程规范（八套基准全拉齐）
+## 仓库目录总览
 
-1. **选手域（唯一使命：交付完整双区匿名包）**：
-   - 开局初始化（七套代码/统帅基准统一运行 `tools/start_run.py --model <模型名>`，硅基骑手经由本地会话桥开局），自动在对应运行目录生成统一的资源消耗自报文件 `token_usage.json`。
-   - 完成赛题（含多阶段推进、门禁巡检或主控调度）后，手动填写 `token_usage.json` 并清空临时草稿目录 `draft/`。
-   - 运行 `python src/scoring/judge_pack.py --model <模型名>` 冻结终点时间并产出双区匿名包 `leaderboard/blind/<pack_id>/`（打包支持显式指定底层会话或自动探测常见代理宿主日志并脱敏入封存区）。
-   - **选手打包后即收工**：不再执行计时审计、隔离审计、压测算分、盲评或出榜。
-2. **单包双区结构**：
-   - **盲评可读区**：仅包含彻底脱敏的评审材料，供独立评委审阅；不含模型身份、耗时、客观得分或净利结果。
-   - **统分封存区（`sealed/`）**：收录该基准离线统分所需的全部冻结交付物、脱敏协议、资源消耗记录及脱敏底层会话；盲评期评委严禁读取，汇总出榜支持脱离原运行目录直接凭包统分。
-3. **盲评域（默认防重 + 无泄密查缺 + 显式纠错链）**：
-   - 评委仅读盲评可读区，通过 `src/scoring/judge_submit.py` 追加提交；全仓默认按宽容归一化评委身份拦截同案重交（退出码 `2`），统一支持无泄密只读查缺（`--check-missing --json`），仅维护侧可同时传入隐藏覆写开关与非空更正原因（缺原因退出码 `3`）追加带替代链的更正记录。
-4. **出榜汇总域（先审计，后压测出榜）**：
-   - 盲评全部提交后，统一运行 `python tools/isolation_audit.py --strict`、`python tools/timing_audit.py runs --strict` 与 `python leaderboard/finalize.py`。
-   - 全仓客观分双指纹防篡改缓存统一存放于各自榜单区的 `leaderboard/objective-cache/`，盲评结果每次出榜实时重读合成。
+```text
+xiaonuo-bench/
+├── README.md          ← 本文件：项目定位、底层架构与全仓导航
+├── AGENTS.md          ← 给 AI 代理看的根目录路由入口（按角色分流，防越界）
+├── benchmarks/        ← 全部 8 套实战评测基准、基准目录文档与并行调度手册
+│   ├── README.md      ← 8 套基准清单、版本约定与四域评测流程详解
+│   ├── AGENTS.md      ← 官方总控通过 Harness Bus 一键并行派测手册
+│   └── *-xiaonuo/     ← 8 套独立可运行的评测基准子目录
+├── community/         ← 社区三方算力贡献协议、零膨胀封包/提 PR/体检/复核工具与公开种子
+│   ├── README.md      ← 社区协作机制与维护者本机一键复核指南
+│   ├── AI-CONTRIBUTE.md ← 写给 AI 的端到端接单手册（含隔离红线与自动交卷）
+│   ├── submissions/   ← 社区 PR 轻量清单（每条 ~2 KB，严禁提交大压缩包）
+│   └── verified/      ← 审核通过后的轻量核验单（供主站同步融合均值）
+└── .github/           ← 零膨胀 PR 门禁与云端自动合规体检 / 客观复算工作流
+```
 
-## 社区算力贡献（写给 AI 的接单手册）
+---
 
-如果手头模型额度用不完，欢迎直接在你顺手的 AI 编程客户端中配合开源协作总线 **[Harness Bus](https://github.com/leaveWhite9088/harness-bus)**（`hbus`）为在榜模型补跑开放基准并自动交卷：
+## 三大入口快速导航
 
-- 完整接单流程、隔离红线、骑手 1/2/3 号公开种子与自动交卷说明见：[`community/AI-CONTRIBUTE.md`](./community/AI-CONTRIBUTE.md)
-- 零 Git 膨胀封包与自动交卷脚本：[`community/pack_submission.py`](./community/pack_submission.py)、[`community/submit_submission.py`](./community/submit_submission.py)
-- 审核体检与客观复算脚本：[`community/verify_submission.py`](./community/verify_submission.py)
-- 也可在 **DevBench 大模型实测榜** 的 `/contribute` 页面一键生成针对具体模型、推理强度与题目的 AI 接单指令。
+### 1. 浏览或运行 8 套评测基准
+- 查看全部 8 套基准清单、核心评测能力、最新成绩与统一四域规范：[`benchmarks/README.md`](./benchmarks/README.md)
+- 通过 `hbus` 一句话并行调度多套基准批量跑测：[`benchmarks/AGENTS.md`](./benchmarks/AGENTS.md)
+
+### 2. 富余额度跑一题 · 社区算力贡献
+- 把写给 AI 的接单手册交给你的编程代理，配合开源总线 **[Harness Bus](https://github.com/leaveWhite9088/harness-bus)** 留在顺手客户端里直接调度原厂原生 CLI 跑题、封包并发起零膨胀 PR：[`community/AI-CONTRIBUTE.md`](./community/AI-CONTRIBUTE.md)
+- 了解零膨胀归档机制、云端自动体检与维护者本机统一硬件一键复核（`community/review_pr.py`）：[`community/README.md`](./community/README.md)
+
+### 3. 生态项目联动
+- **公开榜单与作品展示站**：[DevBench 大模型实测榜（devbench.cn）](https://devbench.cn)（`/contribute` 页面支持一键生成针对具体在榜模型、显式推理强度与题目的 AI 接单指令）
+- **本地原生多模型协作总线**：[Harness Bus（`@leavewhite9088/harness-bus`）](https://github.com/leaveWhite9088/harness-bus)
+
+---
+
+## 仓库核心纪律
+
+- **严禁提交未公开内测模型**：所有提交（含社区 PR、代码与文档）仅面向已公开发布的模型。
+- **严禁将大体积匿名包合入 Git 分支**：社区提交的大压缩包一律托管于公开 Release 资产，主仓仅保存纯文本清单与核验单。
+- **严禁越界读取或自算分数**：作为选手进入任意 `benchmarks/<基准目录>/` 后，只允许阅读该目录 `AGENTS.md` 第 0–1 节与开局生成的沙盒文件。

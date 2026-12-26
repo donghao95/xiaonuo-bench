@@ -146,7 +146,12 @@ def compute_tree_sha256(directory: Path) -> str:
 
 
 def _load_seeds_table(root: Path = ROOT) -> list[dict[str, Any]]:
-    seeds_file = Path(os.environ.get("SR_SEEDS") or (root.parent / ".sr-seeds" / "seeds.json"))
+    default_seeds = (
+        root.parent.parent / ".sr-seeds" / "seeds.json"
+        if (root.parent.parent / ".sr-seeds" / "seeds.json").is_file()
+        else root.parent / ".sr-seeds" / "seeds.json"
+    )
+    seeds_file = Path(os.environ.get("SR_SEEDS") or default_seeds)
     if not seeds_file.exists():
         raise RuntimeError(f"找不到种子明文：{seeds_file}（由评测环境放置，或用环境变量 SR_SEEDS 指定）")
     return json.loads(seeds_file.read_text(encoding="utf-8"))["seeds"]

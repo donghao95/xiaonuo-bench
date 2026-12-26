@@ -9,12 +9,12 @@
 
 | 基准标识 | 中文名 | 目录 | 运行环境 |
 | --- | --- | --- | --- |
-| `creator-hub` | 创作者顾问工作台 | `creator-hub-xiaonuo/` | Python 3.11+（打包截图需 Playwright/Chromium） |
-| `global-settle` | 多国清结算与全球财资 | `global-settle-xiaonuo/` | 仅需 Python 3.11+ 标准库 |
-| `legacy-rescue` | 遗留救火 · 复杂暗病排障 | `legacy-rescue-xiaonuo/` | Python 3.11+ |
-| `shield-turbo` | 疾风铁盾 · 性能压榨与安全加固 | `shield-turbo-xiaonuo/` | 仅需 Python 3.11+ 标准库 |
-| `stream-forge` | 流铸中枢 · 异构数据摄取与异步处理 | `stream-forge-xiaonuo/` | Python 3.11+（含 aiohttp）与 Node.js 22+ |
-| `silicon-rider` | 硅基骑手 · 动态外卖调度 | `silicon-rider-xiaonuo/` | Node.js 20+ 与 Python 3.11+（使用公开 1/2/3 号种子，串行 3 局） |
+| `creator-hub` | 创作者顾问工作台 | `benchmarks/creator-hub-xiaonuo/` | Python 3.11+（打包截图需 Playwright/Chromium） |
+| `global-settle` | 多国清结算与全球财资 | `benchmarks/global-settle-xiaonuo/` | 仅需 Python 3.11+ 标准库 |
+| `legacy-rescue` | 遗留救火 · 复杂暗病排障 | `benchmarks/legacy-rescue-xiaonuo/` | Python 3.11+ |
+| `shield-turbo` | 疾风铁盾 · 性能压榨与安全加固 | `benchmarks/shield-turbo-xiaonuo/` | 仅需 Python 3.11+ 标准库 |
+| `stream-forge` | 流铸中枢 · 异构数据摄取与异步处理 | `benchmarks/stream-forge-xiaonuo/` | Python 3.11+（含 aiohttp）与 Node.js 22+ |
+| `silicon-rider` | 硅基骑手 · 动态外卖调度 | `benchmarks/silicon-rider-xiaonuo/` | Node.js 20+ 与 Python 3.11+（使用公开 1/2/3 号种子，串行 3 局） |
 
 ---
 
@@ -45,7 +45,7 @@ hbus models <原生CLI>
 # 3. 稀疏克隆基准仓（仅拉取 community/ 与目标基准目录，秒级拉完且兼容 Windows 长路径）
 git clone -c core.longpaths=true --depth 1 --filter=blob:none --sparse https://github.com/leaveWhite9088/xiaonuo-bench.git
 cd xiaonuo-bench
-git sparse-checkout set community <基准目录>
+git sparse-checkout set community benchmarks/<基准子目录>
 ```
 
 ### 第 2 步：按原厂底座优先通过 `hbus run` 派发选手任务
@@ -55,7 +55,7 @@ git sparse-checkout set community <基准目录>
 ```bash
 # 派发时务必显式传 --model "<精确底层模型ID>"（严禁省略走默认项）、显式 --effort、--no-worktree，不要传 --role coder/debugger
 hbus run \
-  -C "<xiaonuo-bench绝对路径>/<基准目录>" \
+  -C "<xiaonuo-bench绝对路径>/benchmarks/<基准子目录>" \
   --no-worktree \
   --cli <原生CLI> \
   [--native | --provider <渠道ID>] \
@@ -68,7 +68,7 @@ hbus run \
 EOF
 ```
 
-- 跑 `silicon-rider` 时，先在任务书中注明将环境变量 `SR_SEEDS` 指向 `../community/silicon-rider-seeds-123.json` 的绝对路径，并串行手动跑完 `--seed-index 1`、2、3 三局。
+- 跑 `silicon-rider` 时，先在任务书中注明将环境变量 `SR_SEEDS` 指向 `../../community/silicon-rider-seeds-123.json` 的绝对路径，并串行手动跑完 `--seed-index 1`、2、3 三局。
 - 后台运行时可用 `hbus wait <jobId>` 等待完成、`hbus tail <jobId> --mode tools` 查看进展。
 
 ### 第 3 步：一键封包并由 AI 自动交卷
@@ -80,7 +80,7 @@ EOF
 # 注意：--effort、--resolved-model（底层实跑模型 ID）、--provider（实际调用渠道）均为必填，禁止写 default
 python community/pack_submission.py \
   --suite <基准标识> \
-  --pack-dir <基准目录>/leaderboard/blind/<pack_id> \
+  --pack-dir benchmarks/<基准子目录>/leaderboard/blind/<pack_id> \
   --model "<在榜基础模型名称>" \
   --effort "<显式推理强度>" \
   --harness "<实际使用的原厂CLI或客户端>" \

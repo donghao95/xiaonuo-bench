@@ -31,7 +31,10 @@ let seedIndex = null;
 let SEED;
 if (arg('seed-index') !== undefined) {
   seedIndex = Number(arg('seed-index'));
-  const file = process.env.SR_SEEDS || path.join(ROOT, '..', '.sr-seeds', 'seeds.json');
+  const file = process.env.SR_SEEDS
+    || (fs.existsSync(path.join(ROOT, '..', '..', '.sr-seeds', 'seeds.json'))
+      ? path.join(ROOT, '..', '..', '.sr-seeds', 'seeds.json')
+      : path.join(ROOT, '..', '.sr-seeds', 'seeds.json'));
   if (!fs.existsSync(file)) { console.error(`找不到种子明文：${file}（由评测环境放置，或用环境变量 SR_SEEDS 指定）`); process.exit(1); }
   const hit = readJson(file).seeds.find(s => s.index === seedIndex);
   if (!hit) { console.error(`种子表里没有序号 ${seedIndex}`); process.exit(1); }

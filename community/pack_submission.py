@@ -47,7 +47,7 @@ def load_config() -> dict:
 
 def find_open_suite(cfg: dict, suite_key: str) -> dict:
     for item in cfg["openSuites"]:
-        if item["key"] == suite_key or item["dir"] == suite_key:
+        if suite_key in {item["key"], item["dir"], Path(item["dir"]).name}:
             return item
     closed = {c["key"]: c["reason"] for c in cfg.get("closedSuites", [])}
     if suite_key in closed:

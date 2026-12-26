@@ -21,7 +21,10 @@ const ROOT = path.resolve(HERE, '..');
 const SESS_DIR = path.join(ROOT, '.sessions');
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const cmd = process.argv[2];
-const SEEDS_PATH = process.env.SR_SEEDS || path.join(ROOT, '..', '.sr-seeds', 'seeds.json');
+const SEEDS_PATH = process.env.SR_SEEDS
+  || (fs.existsSync(path.join(ROOT, '..', '..', '.sr-seeds', 'seeds.json'))
+    ? path.join(ROOT, '..', '..', '.sr-seeds', 'seeds.json')
+    : path.join(ROOT, '..', '.sr-seeds', 'seeds.json'));
 
 function readSeed(index) {
   if (!fs.existsSync(SEEDS_PATH)) {
