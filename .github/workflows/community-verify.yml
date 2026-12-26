@@ -1,0 +1,175 @@
+name: Community Submission Verify
+
+on:
+  pull_request:
+    paths:
+      - "community/submissions/*.json"
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  verify-pr:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR head
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Enforce zero-bloat PR diff policy and download archive
+        id: extract
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess, urllib.request
+
+          base = os.environ["BASE_SHA"]
+          head = os.environ["HEAD_SHA"]
+          changed = subprocess.check_output(["git", "diff", "--name-only", f"{base}..{head}"], text=True).splitlines()
+          changed = [c.strip() for c in changed if c.strip()]
+          if not changed:
+              raise SystemExit("PR 未包含任何变更文件。")
+          bad = [c for c in changed if not (c.startswith("community/submissions/") and c.endswith(".json"))]
+          if bad:
+              raise SystemExit(f"零膨胀门禁拦截：社区提交 PR 只允许新增 community/submissions/*.json，检测到多余文件：{bad}")
+          if len(changed) != 1:
+              raise SystemExit(f"单次 PR 仅允许提交 1 份清单文件，当前包含 {len(changed)} 份。")
+
+          manifest_path = pathlib.Path(changed[0]).resolve()
+          if manifest_path.stat().st_size > 32 * 1024:
+              raise SystemExit("零膨胀门禁拦截：单个清单 JSON 不得超过 32 KB。")
+
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          archive_url = (manifest.get("archiveUrl") or "").strip()
+          if not archive_url.startswith("https://"):
+              raise SystemExit("清单缺少有效的 HTTPS archiveUrl 下载链接。")
+
+          work = pathlib.Path("/tmp/submission")
+          work.mkdir(parents=True, exist_ok=True)
+          archive_path = work / "pack.tar.gz"
+          req = urllib.request.Request(archive_url, headers={"User-Agent": "xiaonuo-bench-verifier"})
+          with urllib.request.urlopen(req, timeout=120) as resp:
+              archive_path.write_bytes(resp.read())
+
+          out = os.environ["GITHUB_OUTPUT"]
+          with open(out, "a", encoding="utf-8") as fh:
+              fh.write(f"archive_url={archive_url}\n")
+              fh.write(f"manifest_path={manifest_path}\n")
+              fh.write(f"archive_path={archive_path}\n")
+          PY
+
+      - name: Run compliance audit and real objective verification
+        id: verify
+        run: |
+          python3 community/verify_submission.py \
+            --archive "${{ steps.extract.outputs.archive_path }}" \
+            --manifest "${{ steps.extract.outputs.manifest_path }}" \
+            --archive-url "${{ steps.extract.outputs.archive_url }}" \
+            --issue-url "${{ github.event.pull_request.html_url }}" \
+            --report-out /tmp/submission/report.md
+
+      - name: Post verification report to PR
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const reportPath = '/tmp/submission/report.md';
+            let body = '⚠️ 自动体检或零膨胀门禁未通过，请查看本次 Action 日志排查问题。';
+            if (fs.existsSync(reportPath)) {
+              body = fs.readFileSync(reportPath, 'utf8');
+            }
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });
+
+  verify-issue:
+    if: github.event_name == 'issues' && (contains(github.event.issue.labels.*.name, 'community-submission') || startsWith(github.event.issue.title, '[社区实测]'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Extract manifest and download archive attachment
+        id: extract
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, re, urllib.request
+
+          body = os.environ.get("ISSUE_BODY", "")
+          json_blocks = re.findall(r"```json\s*(\{.*?\})\s*```", body, re.S)
+          if not json_blocks:
+              raise SystemExit("未在 Issue 正文中找到 ```json ... ``` 格式的 manifest 清单。")
+          manifest = json.loads(json_blocks[0])
+          work = pathlib.Path("/tmp/submission")
+          work.mkdir(parents=True, exist_ok=True)
+          manifest_path = work / "manifest.json"
+          manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+
+          urls = re.findall(r"https://github\.com/user-attachments/files/[^\s)\"'>]+|https://[^\s)\"'>]+\.tar\.gz", body)
+          if not urls:
+              raise SystemExit("未在 Issue 正文中找到 .tar.gz 附件下载链接。")
+          archive_url = urls[0]
+          archive_path = work / "pack.tar.gz"
+          req = urllib.request.Request(archive_url, headers={"User-Agent": "xiaonuo-bench-verifier"})
+          with urllib.request.urlopen(req, timeout=120) as resp:
+              archive_path.write_bytes(resp.read())
+
+          out = os.environ["GITHUB_OUTPUT"]
+          with open(out, "a", encoding="utf-8") as fh:
+              fh.write(f"archive_url={archive_url}\n")
+              fh.write(f"manifest_path={manifest_path}\n")
+              fh.write(f"archive_path={archive_path}\n")
+          PY
+
+      - name: Run compliance audit and real objective verification
+        id: verify
+        continue-on-error: true
+        run: |
+          python3 community/verify_submission.py \
+            --archive "${{ steps.extract.outputs.archive_path }}" \
+            --manifest "${{ steps.extract.outputs.manifest_path }}" \
+            --archive-url "${{ steps.extract.outputs.archive_url }}" \
+            --issue-url "${{ github.event.issue.html_url }}" \
+            --report-out /tmp/submission/report.md
+
+      - name: Post verification report to issue
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const reportPath = '/tmp/submission/report.md';
+            let body = '⚠️ 自动体检未能完成，请检查 Issue 中是否附带了有效的 `.tar.gz` 附件和完整 `manifest.json`。';
+            if (fs.existsSync(reportPath)) {
+              body = fs.readFileSync(reportPath, 'utf8');
+            }
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });

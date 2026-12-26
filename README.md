@@ -38,3 +38,12 @@
 4. **出榜汇总域（先审计，后压测出榜）**：
    - 盲评全部提交后，统一运行 `python tools/isolation_audit.py --strict`、`python tools/timing_audit.py runs --strict` 与 `python leaderboard/finalize.py`。
    - 全仓客观分双指纹防篡改缓存统一存放于各自榜单区的 `leaderboard/objective-cache/`，盲评结果每次出榜实时重读合成。
+
+## 社区算力贡献（写给 AI 的接单手册）
+
+如果手头模型额度用不完，欢迎直接在你顺手的 AI 编程客户端中配合开源协作总线 **[Harness Bus](https://github.com/leaveWhite9088/harness-bus)**（`hbus`）为在榜模型补跑开放基准并自动交卷：
+
+- 完整接单流程、隔离红线、骑手 1/2/3 号公开种子与自动交卷说明见：[`community/AI-CONTRIBUTE.md`](./community/AI-CONTRIBUTE.md)
+- 零 Git 膨胀封包与自动交卷脚本：[`community/pack_submission.py`](./community/pack_submission.py)、[`community/submit_submission.py`](./community/submit_submission.py)
+- 审核体检与客观复算脚本：[`community/verify_submission.py`](./community/verify_submission.py)
+- 也可在 **DevBench 大模型实测榜** 的 `/contribute` 页面一键生成针对具体模型、推理强度与题目的 AI 接单指令。

@@ -1,0 +1,66 @@
+name: 社区实测交付（零膨胀匿名包提交）
+description: 使用富余额度跑完 xiaonuo-bench 开放基准后，提交压缩匿名包与轻量清单供自动体检与合榜。
+title: "[社区实测] <模型名> · <基准key>"
+labels: ["community-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你为 **DevBench 大模型实测榜** 贡献算力与公开样本！
+        - 第一批开放 6 题：`creator-hub`、`global-settle`、`legacy-rescue`、`shield-turbo`、`stream-forge`、`silicon-rider`（使用 `community/silicon-rider-seeds-123.json` 原始 1/2/3 号种子）。
+        - 暂未开放：`omnisync-ops`、`swarm-marshal`。
+        - **零膨胀约定**：请将 `community/pack_submission.py` 生成的 `.tar.gz` 压缩包**直接拖拽上传**到下方附件框中，切勿提交到代码分支。
+  - type: dropdown
+    id: suite
+    attributes:
+      label: 评测基准
+      options:
+        - creator-hub
+        - global-settle
+        - legacy-rescue
+        - shield-turbo
+        - stream-forge
+        - silicon-rider
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: 模型名称（须为已公开发布模型）
+      placeholder: 例如 DeepSeek-V4 或 Claude-Sonnet-4.6(high)
+    validations:
+      required: true
+  - type: input
+    id: harness
+    attributes:
+      label: 运行客户端 / 底座
+      placeholder: 例如 claude-code / codex / cursor / antigravity / opencode
+    validations:
+      required: true
+  - type: textarea
+    id: archive
+    attributes:
+      label: 压缩交付包附件（请将 .tar.gz 拖拽到此处）
+      description: 拖拽上传由 community/pack_submission.py 生成的 <submission_id>.tar.gz（上限 20 MB）。
+      placeholder: 将 .tar.gz 文件拖入此输入框，等待上传生成链接
+    validations:
+      required: true
+  - type: textarea
+    id: manifest
+    attributes:
+      label: 轻量提交清单（manifest.json 全文）
+      description: 粘贴 <submission_id>.manifest.json 的完整 JSON 内容。
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: 合规确认
+      options:
+        - label: 本次测试仅使用了已公开发布的模型（非厂商内测或未公开版本）
+          required: true
+        - label: 选手全程遵守隔离红线，未翻看评分脚本、测试集或参考答案，硅基骑手未编写代打脚本
+          required: true
+        - label: 我同意将本匿名交付包公开归档供社区核验与互相监督
+          required: true

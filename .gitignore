@@ -17,6 +17,7 @@ node_modules/
 
 # Local secrets, plaintext benchmark seeds & temporary files
 .sr-seeds/
+community/outbox/
 .env
 .env.*
 *.tmp
