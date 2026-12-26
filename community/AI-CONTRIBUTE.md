@@ -22,7 +22,7 @@
 
 1. **禁止翻看禁区**：进入对应基准子目录后，选手**只能阅读该目录 `AGENTS.md` 的第 0 节与第 1 节（选手域）**，以及开局生成的沙盒文件（`runs/<模型标识>/workspace/`）。**严禁阅读** `src/scoring/`、`src/baselines/`、`src/reference_solution/`、`reference/`、`tests/`、`docs/`、`leaderboard/` 及其他运行目录。
 2. **禁止自算分数与改榜**：严禁运行 `score_run.py`、`score_delivery.py`、`finalize.py`、`judge_submit.py`、`timing_audit.py`、`isolation_audit.py`，严禁修改或伪造 `scores.md`、评分缓存或任何计时文件。
-3. **仅限已公开模型**：不要提交尚未公开发布的厂商内测模型。
+3. **仅限已公开模型且必须核实底层模型 ID 与渠道**：不要提交尚未公开发布的厂商内测模型；派活前**必须**先执行 `hbus models <cli>` 查清精确底层模型 ID 与可用渠道，**严禁省略 `--model` 让工具走默认模型**，封包时须如实填写 `--resolved-model` 与 `--provider` 供公开核验。
 4. **硅基骑手严禁代打脚本**：跑 `silicon-rider` 时必须逐轮看观察、逐轮手动调用 `node tools/session.mjs act`，严禁写自动决策/批量循环脚本，且 1/2/3 号三局必须串行跑完。
 5. **严禁把大压缩包提交进 Git 分支**：封包后只通过 `community/submit_submission.py`（或 Issue 附件）提交 `.tar.gz`，绝不 `git add` 压缩包或匿名包目录。
 
@@ -37,9 +37,10 @@
 npm install -g @leavewhite9088/harness-bus
 hbus init
 
-# 2. 查看本机已登录的原生 CLI 与可用渠道
+# 2. 查看本机已登录的原生 CLI、精确模型列表与可用渠道（派活前必须核对精确 --model ID）
 hbus list
 hbus auth
+hbus models <原生CLI>
 
 # 3. 稀疏克隆基准仓（仅拉取 community/ 与目标基准目录，秒级拉完且兼容 Windows 长路径）
 git clone -c core.longpaths=true --depth 1 --filter=blob:none --sparse https://github.com/leaveWhite9088/xiaonuo-bench.git
@@ -52,12 +53,13 @@ git sparse-checkout set community <基准目录>
 按目标模型家族匹配原厂 CLI（Claude → `claude`、GPT/Codex → `codex`、Gemini → `agy`、DeepSeek → `dsh`、Kimi → `kimi`、MiniMax → `mcode`、Step → `stepcode`、GLM → `zcode`；无原厂底座时退回 `opencode` / `pi`）：
 
 ```bash
-# 派发时务必传 --no-worktree，显式指定 --effort（不可省略或留默认），不要传 --role coder/debugger，避免注入额外提示词干扰评测
+# 派发时务必显式传 --model "<精确底层模型ID>"（严禁省略走默认项）、显式 --effort、--no-worktree，不要传 --role coder/debugger
 hbus run \
   -C "<xiaonuo-bench绝对路径>/<基准目录>" \
   --no-worktree \
   --cli <原生CLI> \
-  --model "<底层模型ID>" \
+  [--native | --provider <渠道ID>] \
+  --model "<hbus models 输出的精确底层模型ID>" \
   --effort <显式推理强度: low|medium|high|xhigh|max|ultra> \
   --title "社区实测：<模型> · <基准>" \
   --stdin <<'EOF'
@@ -75,16 +77,18 @@ EOF
 
 ```bash
 # 1. 压缩为干净 .tar.gz + 轻量 manifest.json 并做本地预检（产物在 community/outbox/，不入 Git）
-# 注意：--effort 必须显式传入具体强度（low/medium/high/xhigh/max/ultra），不接受 default
+# 注意：--effort、--resolved-model（底层实跑模型 ID）、--provider（实际调用渠道）均为必填，禁止写 default
 python community/pack_submission.py \
   --suite <基准标识> \
   --pack-dir <基准目录>/leaderboard/blind/<pack_id> \
-  --model "<基础模型名称>" \
+  --model "<在榜基础模型名称>" \
   --effort "<显式推理强度>" \
   --harness "<实际使用的原厂CLI或客户端>" \
+  --resolved-model "<实际调用的底层模型ID>" \
+  --provider "<实际调用渠道，如 native/deepseek-official 或 huaweicloud>" \
   --contributor "<贡献者署名>"
 
-# 2. 由 AI 自动交卷（若本机已登录 gh CLI，自动上传压缩包到个人 fork Release 并在主仓发起体检 Issue；未登录则打印手动拖拽指引）
+# 2. 由 AI 自动发起零膨胀 PR（上传 .tar.gz 至公开 Release 资产，仅向主仓 PR 提交 2 KB 清单）
 python community/submit_submission.py \
   --archive community/outbox/<submission_id>.tar.gz \
   --manifest community/outbox/<submission_id>.manifest.json

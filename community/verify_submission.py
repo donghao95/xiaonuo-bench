@@ -170,6 +170,22 @@ def audit_extracted_pack(pack_dir: Path, suite: dict) -> dict:
             if len(forbidden_hits) >= 20:
                 break
 
+    detected_models: list[str] = []
+    seen_models: set[str] = set()
+    for sf in session_files[:15]:
+        if sf.suffix.lower() != ".jsonl":
+            continue
+        try:
+            for line in sf.read_text(encoding="utf-8", errors="ignore").splitlines():
+                obj = json.loads(line)
+                if isinstance(obj, dict):
+                    val = obj.get("model")
+                    if isinstance(val, str) and val.strip() and val.strip() not in seen_models:
+                        seen_models.add(val.strip())
+                        detected_models.append(val.strip())
+        except Exception:
+            continue
+
     checks = {
         "hasDualZone": has_sealed and has_readable,
         "hasTokenUsage": has_token_usage,
@@ -182,6 +198,7 @@ def audit_extracted_pack(pack_dir: Path, suite: dict) -> dict:
         "checks": checks,
         "fileCount": len(files),
         "sessionLogCount": len(session_files),
+        "detectedModels": detected_models[:10],
         "forbiddenHits": forbidden_hits,
         "tokenUsage": token_usage,
     }
@@ -357,13 +374,17 @@ def render_report(record: dict) -> str:
         f"## {status_emoji} 社区实测自动体检与客观复算报告",
         "",
         f"- **提交编号**：`{record['submissionId']}`",
-        f"- **模型**：`{record['model']}`（显式推理强度：`{record['effort']}`）",
+        f"- **申报模型**：`{record['model']}`（显式推理强度：`{record['effort']}`）",
+        f"- **底层实跑模型**：`{record.get('resolvedModel') or '未申报 ❌'}`",
+        f"- **调用渠道**：`{record.get('provider') or '未申报 ❌'}`",
         f"- **基准题目**：{record['suiteName']}（`{record['suite']}`）",
         f"- **运行底座**：`{record['harness']}`",
         f"- **贡献者**：{record['contributor']}",
         f"- **归档校验（SHA-256）**：`{record['archiveSha256'][:16]}…`（匹配：{record['sha256Matched']}）",
         "",
-        "### 合规与结构检查",
+        "### 合规与身份核对",
+        f"- 底层模型与渠道显式申报：{'通过' if record.get('identityDeclared') else '未通过（缺少 resolvedModel 或 provider）'}",
+        f"- 会话日志检测到的模型字段：{', '.join(f'`{m}`' for m in (audit.get('detectedModels') or [])) or '（日志未含显式 model 字段，审核时请抽查轨迹）'}",
         f"- 双区匿名包完整（可读区 + `sealed/`）：{'通过' if audit['checks']['hasDualZone'] else '未通过'}",
         f"- 禁区路径扫描（防偷看测试/评分代码）：{'通过（零命中）' if audit['checks']['forbiddenPathFree'] else '发现疑点，需人工复核'}",
         f"- 会话轨迹留证：{'已附带（' + str(audit['sessionLogCount']) + ' 份）' if audit['checks']['hasSessionTrace'] else '未检测到（建议补充）'}",
@@ -427,7 +448,16 @@ def main() -> None:
         else:
             objective = try_objective_score(pack_dir, blind_map, suite, manifest)
 
-    if not sha_ok or not audit["passed"] or objective.get("status") == "failed":
+    resolved_model = (manifest.get("resolvedModel") or "").strip()
+    provider = (manifest.get("provider") or "").strip()
+    bad_vals = {"", "default", "auto", "unknown", "none"}
+    identity_declared = (
+        resolved_model.lower() not in bad_vals
+        and provider.lower() not in bad_vals
+        and (manifest.get("effort") or "").strip().lower() not in bad_vals
+    )
+
+    if not sha_ok or not identity_declared or not audit["passed"] or objective.get("status") == "failed":
         status = "rejected"
     elif objective.get("status") == "passed":
         status = "verified_objective"
@@ -445,6 +475,9 @@ def main() -> None:
         "model": manifest["model"],
         "effort": manifest.get("effort", "high"),
         "harness": manifest["harness"],
+        "resolvedModel": resolved_model,
+        "provider": provider,
+        "identityDeclared": identity_declared,
         "contributor": manifest["contributor"],
         "contributorUrl": manifest.get("contributorUrl", ""),
         "submittedAt": manifest.get("submittedAt", ""),

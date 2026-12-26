@@ -177,12 +177,30 @@ def quick_scan_pack(pack_dir: Path, forbidden_paths: list[str]) -> dict:
     if suspect_hits:
         warnings.append(f"在会话日志中检测到 {len(suspect_hits)} 处疑似触碰禁区路径的关键词，审核侧将重点复核。")
 
+    # 提取会话日志里真实记录过的底层模型字段，便于核对是否与申报模型一致
+    detected_models: list[str] = []
+    seen_models: set[str] = set()
+    for sf in session_files[:10]:
+        if sf.suffix.lower() != ".jsonl":
+            continue
+        try:
+            for line in sf.read_text(encoding="utf-8", errors="ignore").splitlines():
+                obj = json.loads(line)
+                if isinstance(obj, dict):
+                    val = obj.get("model")
+                    if isinstance(val, str) and val.strip() and val.strip() not in seen_models:
+                        seen_models.add(val.strip())
+                        detected_models.append(val.strip())
+        except Exception:
+            continue
+
     return {
         "fileCount": len(files),
         "hasSealed": has_sealed,
         "hasReadable": has_readable,
         "hasTokenUsage": has_token_usage,
         "sessionLogCount": len(session_files),
+        "detectedModels": detected_models[:10],
         "suspectHits": suspect_hits,
         "warnings": warnings,
         "precheckPassed": has_sealed and has_readable,
@@ -221,9 +239,11 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="将匿名盲评包压为社区提交归档并做本地预检")
     parser.add_argument("--suite", required=True, help="开放基准 key，如 global-settle / silicon-rider")
     parser.add_argument("--pack-dir", required=True, help="judge_pack.py 生成的 leaderboard/blind/<pack_id> 目录")
-    parser.add_argument("--model", required=True, help="已公开发布的模型完整名称（如 DeepSeek-V4）")
+    parser.add_argument("--model", required=True, help="在榜模型基础名称（如 DeepSeek V4.1 Flash 1214）")
     parser.add_argument("--effort", required=True, choices=["low", "medium", "high", "xhigh", "max", "ultra"], help="显式推理强度（必填，不接受 default）")
-    parser.add_argument("--harness", required=True, help="使用的客户端/底座（如 claude-code / codex / cursor / antigravity）")
+    parser.add_argument("--harness", required=True, help="使用的客户端/底座（如 dsh / claude / codex / mcode / zcode）")
+    parser.add_argument("--resolved-model", required=True, help="底座实际调用的底层模型 ID（必填，须与 hbus models 输出一致，禁止留空或写 default）")
+    parser.add_argument("--provider", required=True, help="实际调用渠道/提供方（必填，如 native/deepseek-official、huaweicloud、minimax）")
     parser.add_argument("--contributor", required=True, help="贡献者署名（建议 GitHub 用户名）")
     parser.add_argument("--contributor-url", default="", help="贡献者主页链接（选填）")
     parser.add_argument("--note", default="", help="运行环境、并发情况或补充说明（选填）")
@@ -234,6 +254,13 @@ def main() -> None:
     cfg = load_config()
     suite = find_open_suite(cfg, args.suite)
     suite_dir = REPO_ROOT / suite["dir"]
+
+    resolved_model = args.resolved_model.strip()
+    provider = args.provider.strip()
+    if not resolved_model or resolved_model.lower() in {"default", "auto", "unknown", "none"}:
+        raise SystemExit("错误：--resolved-model 必须填写实际运行的底层模型 ID（不能为 default/auto/unknown）。")
+    if not provider or provider.lower() in {"default", "auto", "unknown", "none"}:
+        raise SystemExit("错误：--provider 必须填写实际调用渠道/厂商（如 native/deepseek-official、huaweicloud、minimax）。")
 
     pack_dir = Path(args.pack_dir).resolve()
     if not pack_dir.is_dir():
@@ -272,8 +299,10 @@ def main() -> None:
         "suiteDir": suite["dir"],
         "suiteVersion": suite["version"],
         "model": args.model.strip(),
-        "effort": args.effort.strip() or "default",
+        "effort": args.effort.strip(),
         "harness": args.harness.strip(),
+        "resolvedModel": resolved_model,
+        "provider": provider,
         "contributor": args.contributor.strip(),
         "contributorUrl": args.contributor_url.strip() or (
             f"https://github.com/{args.contributor.strip().lstrip('@')}"
