@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "global-settle-GPT-6.3-Astra-20261226-143831-ee1b561c",
+  "verifiedAt": "2026-12-26T14:55:48.311829+00:00",
+  "status": "verified_full",
+  "suite": "global-settle",
+  "suiteName": "多国清结算与全球财资",
+  "suiteVersion": "1.0.0",
+  "modelId": "chatgpt63astra-low",
+  "model": "GPT-6.3 Astra (Low)",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.3-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-26T14:38:31.119737+00:00",
+  "packId": "ee1b561c7c07",
+  "seedIndices": null,
+  "archiveSha256": "387dde2187bf367c49ff8dac35094149286dba0dc598c1fc006227c078eee7c9",
+  "sha256Matched": true,
+  "archiveSizeBytes": 229482,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/global-settle-GPT-6.3-Astra-20261226-143831-ee1b561c.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/4",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 21,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.3-astra",
+      "effort=low"
+    ],
+    "forbiddenHits": []
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 60.22,
+    "breakdown": {
+      "A_outcome": 24.8,
+      "B_efficiency": 13.92,
+      "C_quality": 21.5,
+      "total_objective_70": 60.22
+    },
+    "finalizedBreakdown": {
+      "A": 24.8,
+      "B1": 4.92,
+      "B2": 9.0,
+      "C1": 9.0,
+      "C2": 4.5,
+      "C3": 8.0,
+      "stressSec": 21.8,
+      "endToEndMin": 7.3
+    },
+    "excerpt": "[FINALIZED] case-01 -> 客观总分=60.22/70 (A=24.80/30, B=13.92/15, C=21.50/25)"
+  },
+  "blind": {
+    "status": "completed",
+    "score": 19.3,
+    "D1": 7.0,
+    "D2": 6.3,
+    "D3": 6.0,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 79.52
+}
