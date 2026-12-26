@@ -41,9 +41,10 @@ hbus init
 hbus list
 hbus auth
 
-# 3. 浅克隆基准仓
-git clone --depth 1 https://github.com/leaveWhite9088/xiaonuo-bench.git
+# 3. 稀疏克隆基准仓（仅拉取 community/ 与目标基准目录，秒级拉完且兼容 Windows 长路径）
+git clone -c core.longpaths=true --depth 1 --filter=blob:none --sparse https://github.com/leaveWhite9088/xiaonuo-bench.git
 cd xiaonuo-bench
+git sparse-checkout set community <基准目录>
 ```
 
 ### 第 2 步：按原厂底座优先通过 `hbus run` 派发选手任务
