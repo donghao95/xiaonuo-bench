@@ -81,8 +81,16 @@ jobs:
             --issue-url "${{ github.event.pull_request.html_url }}" \
             --report-out /tmp/submission/report.md
 
+      - name: Publish verification report to job summary
+        if: always()
+        run: |
+          if [ -f /tmp/submission/report.md ]; then
+            cat /tmp/submission/report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Post verification report to PR
         if: always()
+        continue-on-error: true
         uses: actions/github-script@v7
         with:
           script: |

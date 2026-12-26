@@ -50,7 +50,7 @@ def load_config() -> dict:
 def safe_extract(archive: Path, target_dir: Path) -> list[Path]:
     extracted: list[Path] = []
     total_size = 0
-    with tarfile.open(archive, "r:gz") as tf:
+    with tarfile.open(archive, "r:*") as tf:
         members = tf.getmembers()
         if len(members) > MAX_EXTRACTED_FILES:
             raise ValueError(f"归档文件数量超限（{len(members)} > {MAX_EXTRACTED_FILES}）")
@@ -253,6 +253,44 @@ def _extract_objective_from_dir(run_dir: Path) -> tuple[float | None, dict]:
     return None, {}
 
 
+def _extract_sealed_bundle(bundle: Path, dst_dir: Path) -> None:
+    """还原 xiaonuo-sealed-bundle-v1（内容寻址去重 blobs/ + manifest.json）或常规 tar 归档。"""
+    with tarfile.open(bundle, "r:*") as tf:
+        try:
+            m_member = tf.getmember("manifest.json")
+        except KeyError:
+            safe_extract(bundle, dst_dir)
+            return
+        fh = tf.extractfile(m_member)
+        manifest = json.loads(fh.read().decode("utf-8")) if fh is not None else {}
+        if not isinstance(manifest, dict) or manifest.get("schema") != "xiaonuo-sealed-bundle-v1":
+            safe_extract(bundle, dst_dir)
+            return
+        entries = manifest.get("entries") or {}
+        root_resolved = dst_dir.resolve()
+        blob_cache: dict[str, bytes] = {}
+        for rel, digest in entries.items():
+            if not isinstance(rel, str) or "\\" in rel or rel.startswith("/"):
+                raise ValueError(f"非法 sealed bundle 路径：{rel!r}")
+            dest = (dst_dir / rel).resolve()
+            if not str(dest).startswith(str(root_resolved)):
+                raise ValueError(f"sealed bundle 路径穿越：{rel!r}")
+            if digest not in blob_cache:
+                bf = tf.extractfile(tf.getmember(f"blobs/{digest}"))
+                if bf is None:
+                    raise ValueError(f"sealed bundle 缺失内容块：{digest}")
+                data = bf.read()
+                if hashlib.sha256(data).hexdigest() != digest:
+                    raise ValueError(f"sealed bundle 内容块校验失败：{digest[:12]}")
+                blob_cache[digest] = data
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(blob_cache[digest])
+        for ed in manifest.get("empty_dirs") or []:
+            dest_d = (dst_dir / ed).resolve()
+            if str(dest_d).startswith(str(root_resolved)):
+                dest_d.mkdir(parents=True, exist_ok=True)
+
+
 def _restore_sealed_case(case_dir: Path, dst_run: Path, model_label: str) -> None:
     """将 sealed/cases/<case_id>/ 还原为与 runs/<name>/ 等价的临时运行目录供客观压测脚本直跑。"""
     dst_run.mkdir(parents=True, exist_ok=True)
@@ -274,7 +312,14 @@ def _restore_sealed_case(case_dir: Path, dst_run: Path, model_label: str) -> Non
         shutil.copy2(tu_src, dst_run / "token_usage.json")
     deliv = case_dir / "deliverables"
     if deliv.is_dir():
+        bundle = deliv / "bundle.tar.xz"
+        if not bundle.is_file():
+            bundle = deliv / "bundle.tar.gz"
+        if bundle.is_file():
+            _extract_sealed_bundle(bundle, dst_run)
         for item in deliv.iterdir():
+            if item.name in {"bundle.tar.xz", "bundle.tar.gz"}:
+                continue
             target = dst_run / item.name
             if item.is_dir():
                 shutil.copytree(item, target, dirs_exist_ok=True)
@@ -333,9 +378,40 @@ def try_objective_score(
         for idx, case_dir in enumerate(case_dirs, start=1):
             run_dir = tmp_path / f"case-{idx:02d}"
             _restore_sealed_case(case_dir, run_dir, model_label)
-            cmd = [sys.executable, str(score_script), str(run_dir)]
-            if "--recompute" in help_text:
+            skey = suite["key"]
+            if skey == "stream-forge":
+                cmd = [sys.executable, str(score_script), "--run-dir", str(run_dir)]
+            elif skey == "global-settle":
+                cmd = [
+                    sys.executable,
+                    str(score_script),
+                    "--no-record",
+                    "--allow-unpacked",
+                    str(run_dir),
+                    model_label,
+                ]
+            elif skey == "silicon-rider":
+                cmd = [
+                    sys.executable,
+                    str(score_script),
+                    "--no-record",
+                    str(run_dir),
+                    model_label,
+                ]
+            elif skey == "creator-hub":
+                cmd = [
+                    sys.executable,
+                    str(score_script),
+                    "--no-record",
+                    str(run_dir),
+                    model_label,
+                ]
+            else:
+                cmd = [sys.executable, str(score_script), str(run_dir)]
+            if "--recompute" in help_text and "--recompute" not in cmd:
                 cmd.append("--recompute")
+            if skey == "shield-turbo" and "--allow-unpacked" in help_text:
+                cmd.append("--allow-unpacked")
             try:
                 res = subprocess.run(
                     cmd,
