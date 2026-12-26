@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.3-Astra-20261226-112216-4d991597",
+  "verifiedAt": "2026-12-26T13:22:12.647358+00:00",
+  "status": "verified_full",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.3 Astra (Medium)",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.3-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-26T11:22:16.507115+00:00",
+  "packId": "4d9915974e7b",
+  "seedIndices": null,
+  "archiveSha256": "f2ab261b60825c66f173a7080c22d7161f07dae5f387e03a29a4b3b8b602b3d0",
+  "sha256Matched": true,
+  "archiveSizeBytes": 351888,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.3-Astra-20261226-112216-4d991597.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/3",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 54,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.3-astra",
+      "effort=medium"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本局准确累计词元及缓存读写统计，各计数保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 55.62,
+    "breakdown": {
+      "A_performance": 24.08,
+      "B_conservation_efficiency": 6.54,
+      "C_redteam_security": 25.0,
+      "total_objective_70": 55.62
+    },
+    "excerpt": "[FINALIZED] case-01 -> 客观总分=55.62/70 (A=24.08/32, B=6.54/10, C=25.00/28)",
+    "finalizedBreakdown": {
+      "A": 24.08,
+      "B1": 3.96,
+      "B2": 2.58,
+      "C1": 8.7,
+      "C2": 9.0,
+      "C3": 7.3,
+      "speedup": 601.21,
+      "endToEndMin": 6.53
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 25.5,
+    "D1": 9.4,
+    "D2": 8.8,
+    "D3": 7.3,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 81.12,
+  "modelId": "chatgpt63astra-medium"
+}
