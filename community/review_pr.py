@@ -65,9 +65,56 @@ def fetch_pr_meta(pr_num: str, repo: str) -> dict:
 
 
 def download_file(url: str, dest: Path) -> None:
-    req = urllib.request.Request(url, headers={"User-Agent": "xiaonuo-bench-local-reviewer"})
-    with urllib.request.urlopen(req, timeout=180) as resp:
-        dest.write_bytes(resp.read())
+    """下载公开归档文件，带自动重试与断点续传，避免 GitHub Release 大包偶发 IncompleteRead。"""
+    import time
+
+    curl_bin = shutil.which("curl.exe") or shutil.which("curl")
+    if curl_bin:
+        for attempt in range(1, 5):
+            res = subprocess.run(
+                [
+                    curl_bin,
+                    "-fsSL",
+                    "--retry",
+                    "3",
+                    "--retry-delay",
+                    "2",
+                    "--connect-timeout",
+                    "30",
+                    "--max-time",
+                    "240",
+                    "-C",
+                    "-",
+                    "-A",
+                    "xiaonuo-bench-local-reviewer",
+                    "-o",
+                    str(dest),
+                    url,
+                ],
+                capture_output=True,
+                text=True,
+            )
+            if res.returncode == 0 and dest.is_file() and dest.stat().st_size > 0:
+                return
+            time.sleep(attempt * 2)
+        dest.unlink(missing_ok=True)
+
+    last_err: Exception | None = None
+    for attempt in range(1, 6):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "xiaonuo-bench-local-reviewer"})
+            with urllib.request.urlopen(req, timeout=180) as resp, dest.open("wb") as out:
+                while True:
+                    chunk = resp.read(256 * 1024)
+                    if not chunk:
+                        break
+                    out.write(chunk)
+            return
+        except Exception as exc:
+            last_err = exc
+            dest.unlink(missing_ok=True)
+            time.sleep(attempt * 2)
+    raise RuntimeError(f"下载失败（已重试 5 次）：{last_err}")
 
 
 def fetch_pr_manifest(pr_meta: dict, repo: str) -> tuple[str, dict]:
