@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.1-Sol-20261227-053332-51952753",
+  "submittedAt": "2026-12-27T05:33:32.958942+00:00",
+  "suite": "silicon-rider",
+  "suiteDir": "benchmarks/silicon-rider-xiaonuo",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol",
+  "effort": "high",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "packId": "519527535117",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveFile": "silicon-rider-GPT-6.1-Sol-20261227-053332-51952753.tar.gz",
+  "archiveSha256": "8f530f4603012a58d10f200460e1ae43d43c17dea096b8640d726b6354cab555",
+  "archiveSizeBytes": 1089129,
+  "hasBlindMap": true,
+  "note": "",
+  "precheck": {
+    "fileCount": 24,
+    "hasSealed": true,
+    "hasReadable": true,
+    "hasTokenUsage": true,
+    "sessionLogCount": 6,
+    "detectedModels": [],
+    "suspectHits": [],
+    "warnings": [],
+    "precheckPassed": true
+  },
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.1-Sol-20261227-053332-51952753.tar.gz"
+}
