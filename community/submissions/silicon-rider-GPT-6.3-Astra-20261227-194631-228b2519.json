@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.3-Astra-20261227-194631-228b2519",
+  "submittedAt": "2026-12-27T19:46:31.459337+00:00",
+  "suite": "silicon-rider",
+  "suiteDir": "benchmarks/silicon-rider-xiaonuo",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.3 Astra",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.3-astra",
+  "provider": "native",
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "packId": "228b2519fedf",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveFile": "silicon-rider-GPT-6.3-Astra-20261227-194631-228b2519.tar.gz",
+  "archiveSha256": "79657e0fcefebf7eefa7764019955330311cc6f16f39c07cd02c3bb3f80d565a",
+  "archiveSizeBytes": 1716702,
+  "hasBlindMap": true,
+  "note": "",
+  "precheck": {
+    "fileCount": 24,
+    "hasSealed": true,
+    "hasReadable": true,
+    "hasTokenUsage": true,
+    "sessionLogCount": 6,
+    "detectedModels": [],
+    "suspectHits": [],
+    "warnings": [],
+    "precheckPassed": true
+  },
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.3-Astra-20261227-194631-228b2519.tar.gz"
+}
