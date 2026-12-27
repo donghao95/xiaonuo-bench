@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "silicon-rider-GPT-6-Astra-20261227-052258-eabc9e38",
-  "verifiedAt": "2026-12-27T14:19:48.111873+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "silicon-rider",
   "suiteName": "硅基骑手 · 动态外卖调度",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6 Astra",
+  "model": "GPT-6 Astra (High)",
   "effort": "high",
   "harness": "codex",
   "resolvedModel": "gpt-6-astra",
@@ -58,7 +58,7 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 3,
-    "objectiveScore": 34.25,
+    "objectiveScore": 34.24,
     "breakdown": {
       "A_outcome": 5.96,
       "A_out_of_range": false,
@@ -69,12 +69,28 @@
       "C_quality": 20.2,
       "total_v2_partial": 32.12
     },
-    "excerpt": "客观评分完成（未定稿草稿）：A=8.54 B=8.54 C=21.11 小计=38.19\n校验指纹：scoring=ccbab8585e8c… deliverables=8842ba5db892…\n调用节奏中位间隔 5516 ms；越线=False\n客观评分完成（未定稿草稿）：A=5.78 B=5.78 C=20.87 小计=32.43\n校验指纹：scoring=ccbab8585e8c… deliverables=b36f004674b6…\n调用节奏中位间隔 5451 ms；越线=False\n客观评分完成（未定稿草稿）：A=5.96 B=5.96 C=20.2 小计=32.12\n校验指纹：scoring=ccbab8585e8c… deliverables=feb998c4455d…\n调用节奏中位间隔 5506 ms；越线=False"
+    "excerpt": "客观评分完成（未定稿草稿）：A=8.54 B=8.54 C=21.11 小计=38.19\n校验指纹：scoring=ccbab8585e8c… deliverables=8842ba5db892…\n调用节奏中位间隔 5516 ms；越线=False\n客观评分完成（未定稿草稿）：A=5.78 B=5.78 C=20.87 小计=32.43\n校验指纹：scoring=ccbab8585e8c… deliverables=b36f004674b6…\n调用节奏中位间隔 5451 ms；越线=False\n客观评分完成（未定稿草稿）：A=5.96 B=5.96 C=20.2 小计=32.12\n校验指纹：scoring=ccbab8585e8c… deliverables=feb998c4455d…\n调用节奏中位间隔 5506 ms；越线=False",
+    "finalizedBreakdown": {
+      "A": 6.76,
+      "B1": 2.26,
+      "B2": 4.5,
+      "C1": 9.0,
+      "C2": 8.0,
+      "C3": 3.73,
+      "profit": 135.2,
+      "endToEndMin": 3.9
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 10.17,
+    "D1": 3.33,
+    "D2": 2.83,
+    "D3": 4.0,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 44.41,
+  "modelId": "gpt6-astra-high"
 }

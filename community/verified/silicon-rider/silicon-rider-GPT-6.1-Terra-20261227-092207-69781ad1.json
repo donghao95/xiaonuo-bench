@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "silicon-rider-GPT-6.1-Terra-20261227-092207-69781ad1",
-  "verifiedAt": "2026-12-27T14:22:00.696977+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "silicon-rider",
   "suiteName": "硅基骑手 · 动态外卖调度",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.1 Terra",
+  "model": "GPT-6.1 Terra (Ultra)",
   "effort": "ultra",
   "harness": "codex",
   "resolvedModel": "gpt-6.1-terra",
@@ -70,12 +70,28 @@
       "C_quality": 21.47,
       "total_v2_partial": 57.4
     },
-    "excerpt": "客观评分完成（未定稿草稿）：A=19.82 B=7.08 C=18.48 小计=45.38\n校验指纹：scoring=ccbab8585e8c… deliverables=e710a0aeb655…\n调用节奏中位间隔 8373 ms；越线=True\n客观评分完成（未定稿草稿）：A=18.33 B=11.01 C=20.0 小计=49.34\n校验指纹：scoring=ccbab8585e8c… deliverables=483289de4628…\n调用节奏中位间隔 6301 ms；越线=True\n客观评分完成（未定稿草稿）：A=25.31 B=10.62 C=21.47 小计=57.4\n校验指纹：scoring=ccbab8585e8c… deliverables=ffec3b1df540…\n调用节奏中位间隔 6047 ms；越线=True"
+    "excerpt": "客观评分完成（未定稿草稿）：A=19.82 B=7.08 C=18.48 小计=45.38\n校验指纹：scoring=ccbab8585e8c… deliverables=e710a0aeb655…\n调用节奏中位间隔 8373 ms；越线=True\n客观评分完成（未定稿草稿）：A=18.33 B=11.01 C=20.0 小计=49.34\n校验指纹：scoring=ccbab8585e8c… deliverables=483289de4628…\n调用节奏中位间隔 6301 ms；越线=True\n客观评分完成（未定稿草稿）：A=25.31 B=10.62 C=21.47 小计=57.4\n校验指纹：scoring=ccbab8585e8c… deliverables=ffec3b1df540…\n调用节奏中位间隔 6047 ms；越线=True",
+    "finalizedBreakdown": {
+      "A": 21.15,
+      "B1": 4.87,
+      "B2": 4.7,
+      "C1": 8.4,
+      "C2": 8.0,
+      "C3": 3.58,
+      "profit": 423.1,
+      "endToEndMin": 22.3
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 17.5,
+    "D1": 6.5,
+    "D2": 4.83,
+    "D3": 6.17,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 68.21,
+  "modelId": "gpt61-terra-ultra"
 }

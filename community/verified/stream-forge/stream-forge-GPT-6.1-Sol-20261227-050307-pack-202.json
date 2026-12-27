@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "stream-forge-GPT-6.1-Sol-20261227-050307-pack-202",
-  "verifiedAt": "2026-12-27T13:47:49.120181+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "stream-forge",
   "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.1 Sol",
+  "model": "GPT-6.1 Sol (High)",
   "effort": "high",
   "harness": "codex",
   "resolvedModel": "gpt-6.1-sol",
@@ -54,17 +54,33 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 36.74,
+    "objectiveScore": 37.12,
     "breakdown": {
       "E_efficiency_pace": 8.74,
       "total_objective_80": 36.74
     },
-    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=36.74/80 [Core=28.00/55 (cap=severe_shortboard), M1=1.47, M2=11.01, M3=9.85, M4=5.80, E=8.74/25]"
+    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=36.74/80 [Core=28.00/55 (cap=severe_shortboard), M1=1.47, M2=11.01, M3=9.85, M4=5.80, E=8.74/25]",
+    "finalizedBreakdown": {
+      "core": 28.0,
+      "M1": 1.6,
+      "M2": 11.01,
+      "M3": 10.66,
+      "M4": 5.8,
+      "E": 9.12,
+      "shortboard": "severe_shortboard",
+      "endToEndMin": 8.1
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 14.5,
+    "D1": 5.8,
+    "D2": 4.8,
+    "D3": 3.9,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 51.62,
+  "modelId": "gpt61-sol-high"
 }

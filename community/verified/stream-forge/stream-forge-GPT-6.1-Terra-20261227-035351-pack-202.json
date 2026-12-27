@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "stream-forge-GPT-6.1-Terra-20261227-035351-pack-202",
-  "verifiedAt": "2026-12-27T13:15:41.800055+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "stream-forge",
   "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.1 Terra",
+  "model": "GPT-6.1 Terra (Low)",
   "effort": "low",
   "harness": "codex",
   "resolvedModel": "gpt-6.1-terra",
@@ -54,17 +54,33 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 29.39,
+    "objectiveScore": 30.07,
     "breakdown": {
       "E_efficiency_pace": 6.02,
       "total_objective_80": 29.39
     },
-    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=29.39/80 [Core=23.37/55 (cap=severe_shortboard(under_limit)), M1=1.46, M2=7.78, M3=7.73, M4=6.40, E=6.02/25]"
+    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=29.39/80 [Core=23.37/55 (cap=severe_shortboard(under_limit)), M1=1.46, M2=7.78, M3=7.73, M4=6.40, E=6.02/25]",
+    "finalizedBreakdown": {
+      "core": 23.5,
+      "M1": 1.59,
+      "M2": 7.78,
+      "M3": 7.73,
+      "M4": 6.4,
+      "E": 6.57,
+      "shortboard": "severe_shortboard(under_limit)",
+      "endToEndMin": 3.8
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 7.6,
+    "D1": 2.6,
+    "D2": 2.8,
+    "D3": 2.2,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 37.67,
+  "modelId": "gpt61-terra-low"
 }

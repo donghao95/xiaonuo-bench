@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "shield-turbo-GPT-6.1-Terra-20261227-044314-25208f8d",
-  "verifiedAt": "2026-12-27T11:58:01.419708+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "shield-turbo",
   "suiteName": "疾风铁盾 · 性能压榨与安全加固",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.1 Terra",
+  "model": "GPT-6.1 Terra (Low)",
   "effort": "low",
   "harness": "codex",
   "resolvedModel": "gpt-6.1-terra",
@@ -54,19 +54,35 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 8.17,
+    "objectiveScore": 8.45,
     "breakdown": {
       "A_performance": 0.17,
       "B_conservation_efficiency": 5.0,
       "C_redteam_security": 3.0,
       "total_objective_70": 8.17
     },
-    "excerpt": "[EVALUATED] case-01 -> 客观总分=8.17/70 (A=0.17/32, B=5.00/10, C=3.00/28)"
+    "excerpt": "[EVALUATED] case-01 -> 客观总分=8.17/70 (A=0.17/32, B=5.00/10, C=3.00/28)",
+    "finalizedBreakdown": {
+      "A": 0.0,
+      "B1": 5.0,
+      "B2": 0.0,
+      "C1": 2.5,
+      "C2": 0.95,
+      "C3": 0.0,
+      "speedup": 0.8,
+      "endToEndMin": 0.9
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 1.7,
+    "D1": 0.0,
+    "D2": 1.2,
+    "D3": 0.5,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 10.15,
+  "modelId": "gpt61-terra-low"
 }

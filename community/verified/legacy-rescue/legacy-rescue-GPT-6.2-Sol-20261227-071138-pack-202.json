@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "legacy-rescue-GPT-6.2-Sol-20261227-071138-pack-202",
-  "verifiedAt": "2026-12-27T12:55:16.364614+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "legacy-rescue",
   "suiteName": "遗留救火 · 复杂暗病排障",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.2 Sol",
+  "model": "GPT-6.2 Sol (Ultra)",
   "effort": "ultra",
   "harness": "codex",
   "resolvedModel": "gpt-6.2-sol",
@@ -70,12 +70,31 @@
       "C2_score": 6.0,
       "T_score": 4.986
     },
-    "excerpt": "Error: 历史确认计划不可覆盖\n[2026-12-27 20:55:06,844] ERROR in server: Unhandled request error\nTraceback (most recent call last):\n  File \"D:\\Environment\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 917, in full_dispatch_request\n    rv = self.dispatch_request()\n         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Environment\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 902, in dispatch_request\n    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\easyz工作室\\自媒体\\xiaonuo-bench\\benchmarks\\legacy-rescue-xiaonuo\\src\\scoring\\eval_suite.py\", line 1627, in _boom52\n    raise RuntimeError(\"secret_internal_db_path_boom\")\nRuntimeError: secret_internal_db_path_boom"
+    "excerpt": "Error: 历史确认计划不可覆盖\n[2026-12-27 20:55:06,844] ERROR in server: Unhandled request error\nTraceback (most recent call last):\n  File \"D:\\Environment\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 917, in full_dispatch_request\n    rv = self.dispatch_request()\n         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Environment\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 902, in dispatch_request\n    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\easyz工作室\\自媒体\\xiaonuo-bench\\benchmarks\\legacy-rescue-xiaonuo\\src\\scoring\\eval_suite.py\", line 1627, in _boom52\n    raise RuntimeError(\"secret_internal_db_path_boom\")\nRuntimeError: secret_internal_db_path_boom",
+    "finalizedBreakdown": {
+      "A": 53.14,
+      "A1": 37.34,
+      "A2": 15.8,
+      "B": 0.0,
+      "C": 9.22,
+      "C1": 3.22,
+      "C2": 6.0,
+      "T": 4.99,
+      "penaltyFactor": 1.0,
+      "elapsedMin": 20.04,
+      "audit": "通过"
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 16.0,
+    "D1": 6.1,
+    "D2": 5.3,
+    "D3": 4.6,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 83.34,
+  "modelId": "gpt62-sol-ultra"
 }

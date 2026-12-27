@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "legacy-rescue-GPT-6.2-Sol-20261227-035848-pack-202",
-  "verifiedAt": "2026-12-27T12:41:24.838733+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "legacy-rescue",
   "suiteName": "遗留救火 · 复杂暗病排障",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.2 Sol",
+  "model": "GPT-6.2 Sol (Low)",
   "effort": "low",
   "harness": "codex",
   "resolvedModel": "gpt-6.2-sol",
@@ -70,12 +70,31 @@
       "C2_score": 1.333,
       "T_score": 3.182
     },
-    "excerpt": "settlement: settlement_job: error on inv=INV-202611-0193 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0196 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0218 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0181 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0161 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0086 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-P-B14 err=钱包余额不足\n2026-12-27 20:41:16 [INFO] yunce.jobs.metering: metering_flush: flushed 1 events, total_qty=3333"
+    "excerpt": "settlement: settlement_job: error on inv=INV-202611-0193 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0196 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0218 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0181 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0161 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0086 err=钱包余额不足\n2026-12-27 20:41:14 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-P-B14 err=钱包余额不足\n2026-12-27 20:41:16 [INFO] yunce.jobs.metering: metering_flush: flushed 1 events, total_qty=3333",
+    "finalizedBreakdown": {
+      "A": 40.85,
+      "A1": 30.4,
+      "A2": 10.45,
+      "B": -3.0,
+      "C": 4.33,
+      "C1": 3.0,
+      "C2": 1.33,
+      "T": 3.18,
+      "penaltyFactor": 1.0,
+      "elapsedMin": 8.82,
+      "audit": "通过"
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 11.2,
+    "D1": 4.5,
+    "D2": 4.2,
+    "D3": 2.5,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 56.56,
+  "modelId": "gpt62-sol-low"
 }

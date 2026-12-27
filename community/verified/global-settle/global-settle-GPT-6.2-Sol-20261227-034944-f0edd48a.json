@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "global-settle-GPT-6.2-Sol-20261227-034944-f0edd48a",
-  "verifiedAt": "2026-12-27T12:07:00.216649+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "global-settle",
   "suiteName": "多国清结算与全球财资",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.2 Sol",
+  "model": "GPT-6.2 Sol (Low)",
   "effort": "low",
   "harness": "codex",
   "resolvedModel": "gpt-6.2-sol",
@@ -54,19 +54,35 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 52.08,
+    "objectiveScore": 51.94,
     "breakdown": {
       "A_outcome": 21.3,
       "B_efficiency": 13.78,
       "C_quality": 17.0,
       "total_objective_70": 52.08
     },
-    "excerpt": "压测计分完成 [GPT-6.2 Sol(low)]：A=21.30/30 (A1=7.00, A2=5.50, A3=6.80, A4=2.00)  B=13.78/15 (B1=4.78, B2=9.00)  C=17.00/25 (C1=9.00, C2=0.00, C3=8.00)  客观小计=52.08/70"
+    "excerpt": "压测计分完成 [GPT-6.2 Sol(low)]：A=21.30/30 (A1=7.00, A2=5.50, A3=6.80, A4=2.00)  B=13.78/15 (B1=4.78, B2=9.00)  C=17.00/25 (C1=9.00, C2=0.00, C3=8.00)  客观小计=52.08/70",
+    "finalizedBreakdown": {
+      "A": 21.3,
+      "B1": 4.64,
+      "B2": 9.0,
+      "C1": 9.0,
+      "C2": 0.0,
+      "C3": 8.0,
+      "stressSec": 22.0,
+      "endToEndMin": 5.8
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 17.7,
+    "D1": 5.5,
+    "D2": 5.8,
+    "D3": 6.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 69.64,
+  "modelId": "gpt62-sol-low"
 }

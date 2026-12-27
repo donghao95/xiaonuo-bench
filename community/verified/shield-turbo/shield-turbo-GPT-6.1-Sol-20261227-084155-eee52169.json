@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "shield-turbo-GPT-6.1-Sol-20261227-084155-eee52169",
-  "verifiedAt": "2026-12-27T12:01:43.503733+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "shield-turbo",
   "suiteName": "疾风铁盾 · 性能压榨与安全加固",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.1 Sol",
+  "model": "GPT-6.1 Sol (Ultra)",
   "effort": "ultra",
   "harness": "codex",
   "resolvedModel": "gpt-6.1-sol",
@@ -54,19 +54,35 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 54.61,
+    "objectiveScore": 53.53,
     "breakdown": {
       "A_performance": 25.18,
       "B_conservation_efficiency": 7.43,
       "C_redteam_security": 22.0,
       "total_objective_70": 54.61
     },
-    "excerpt": "[EVALUATED] case-01 -> 客观总分=54.61/70 (A=25.18/32, B=7.43/10, C=22.00/28)"
+    "excerpt": "[EVALUATED] case-01 -> 客观总分=54.61/70 (A=25.18/32, B=7.43/10, C=22.00/28)",
+    "finalizedBreakdown": {
+      "A": 24.16,
+      "B1": 5.0,
+      "B2": 2.37,
+      "C1": 10.0,
+      "C2": 9.0,
+      "C3": 3.0,
+      "speedup": 89.2,
+      "endToEndMin": 16.2
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 25.2,
+    "D1": 9.3,
+    "D2": 8.5,
+    "D3": 7.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 78.73,
+  "modelId": "gpt61-sol-ultra"
 }

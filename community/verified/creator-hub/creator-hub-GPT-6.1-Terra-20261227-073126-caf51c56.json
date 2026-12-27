@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "creator-hub-GPT-6.1-Terra-20261227-073126-caf51c56",
-  "verifiedAt": "2026-12-27T12:37:40.336951+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "creator-hub",
   "suiteName": "创作者顾问工作台",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.1 Terra",
+  "model": "GPT-6.1 Terra (Ultra)",
   "effort": "ultra",
   "harness": "codex",
   "resolvedModel": "gpt-6.1-terra",
@@ -61,12 +61,28 @@
       "C_quality": 10.36,
       "total_objective_70": 35.3
     },
-    "excerpt": "[score_run] case-01 (gpt-6.1 terra(ultra)): A=16.63/30  B=8.31/15  C=10.36/25  => 客观总分=35.30/70  (耗时 52.0s)"
+    "excerpt": "[score_run] case-01 (gpt-6.1 terra(ultra)): A=16.63/30  B=8.31/15  C=10.36/25  => 客观总分=35.30/70  (耗时 52.0s)",
+    "finalizedBreakdown": {
+      "A": 16.63,
+      "B1": 2.77,
+      "B2": 5.54,
+      "C1": 0.98,
+      "C2": 3.57,
+      "C3": 5.81,
+      "firstPaintMs": 104.2,
+      "endToEndMin": 5.0
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 15.5,
+    "D1": 6.7,
+    "D2": 4.4,
+    "D3": 4.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 50.8,
+  "modelId": "gpt61-terra-ultra"
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "stream-forge-GPT-6-Astra-20261227-095151-pack-202",
-  "verifiedAt": "2026-12-27T14:18:46.371858+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "stream-forge",
   "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6 Astra",
+  "model": "GPT-6 Astra (Ultra)",
   "effort": "ultra",
   "harness": "codex",
   "resolvedModel": "gpt-6-astra",
@@ -54,17 +54,33 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 49.59,
+    "objectiveScore": 49.48,
     "breakdown": {
       "E_efficiency_pace": 11.59,
       "total_objective_80": 49.59
     },
-    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=49.59/80 [Core=38.00/55 (cap=shortboard), M1=8.05, M2=12.79, M3=11.21, M4=11.00, E=11.59/25]"
+    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=49.59/80 [Core=38.00/55 (cap=shortboard), M1=8.05, M2=12.79, M3=11.21, M4=11.00, E=11.59/25]",
+    "finalizedBreakdown": {
+      "core": 38.0,
+      "M1": 8.05,
+      "M2": 12.81,
+      "M3": 11.21,
+      "M4": 11.0,
+      "E": 11.48,
+      "shortboard": "shortboard",
+      "endToEndMin": 14.8
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 15.9,
+    "D1": 6.2,
+    "D2": 5.6,
+    "D3": 4.1,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 65.38,
+  "modelId": "gpt6-astra-ultra"
 }

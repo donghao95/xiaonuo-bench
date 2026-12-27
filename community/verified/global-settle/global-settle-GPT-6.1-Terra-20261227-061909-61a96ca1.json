@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "global-settle-GPT-6.1-Terra-20261227-061909-61a96ca1",
-  "verifiedAt": "2026-12-27T12:11:54.089443+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "global-settle",
   "suiteName": "多国清结算与全球财资",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.1 Terra",
+  "model": "GPT-6.1 Terra (High)",
   "effort": "high",
   "harness": "codex",
   "resolvedModel": "gpt-6.1-terra",
@@ -54,19 +54,35 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 49.84,
+    "objectiveScore": 50.62,
     "breakdown": {
       "A_outcome": 23.3,
       "B_efficiency": 10.64,
       "C_quality": 15.9,
       "total_objective_70": 49.84
     },
-    "excerpt": "压测计分完成 [GPT-6.1 Terra(high)]：A=23.30/30 (A1=7.00, A2=7.50, A3=6.80, A4=2.00)  B=10.64/15 (B1=4.12, B2=6.52)  C=15.90/25 (C1=9.00, C2=4.50, C3=2.40)  客观小计=49.84/70"
+    "excerpt": "压测计分完成 [GPT-6.1 Terra(high)]：A=23.30/30 (A1=7.00, A2=7.50, A3=6.80, A4=2.00)  B=10.64/15 (B1=4.12, B2=6.52)  C=15.90/25 (C1=9.00, C2=4.50, C3=2.40)  客观小计=49.84/70",
+    "finalizedBreakdown": {
+      "A": 23.3,
+      "B1": 4.9,
+      "B2": 6.52,
+      "C1": 9.0,
+      "C2": 4.5,
+      "C3": 2.4,
+      "stressSec": 22.7,
+      "endToEndMin": 22.2
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 19.7,
+    "D1": 6.9,
+    "D2": 6.5,
+    "D3": 6.3,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 70.32,
+  "modelId": "gpt61-terra-high"
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "creator-hub-GPT-6-Astra-20261227-050952-9295ae4b",
-  "verifiedAt": "2026-12-27T12:28:26.312002+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "creator-hub",
   "suiteName": "创作者顾问工作台",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6 Astra",
+  "model": "GPT-6 Astra (High)",
   "effort": "high",
   "harness": "codex",
   "resolvedModel": "gpt-6-astra",
@@ -61,12 +61,28 @@
       "C_quality": 20.54,
       "total_objective_70": 60.67
     },
-    "excerpt": "[score_run] case-01 (gpt-6 astra(high)): A=26.75/30  B=13.38/15  C=20.54/25  => 客观总分=60.67/70  (耗时 59.1s)"
+    "excerpt": "[score_run] case-01 (gpt-6 astra(high)): A=26.75/30  B=13.38/15  C=20.54/25  => 客观总分=60.67/70  (耗时 59.1s)",
+    "finalizedBreakdown": {
+      "A": 26.75,
+      "B1": 4.46,
+      "B2": 8.92,
+      "C1": 4.94,
+      "C2": 8.0,
+      "C3": 7.6,
+      "firstPaintMs": 102.5,
+      "endToEndMin": 6.3
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 18.0,
+    "D1": 6.4,
+    "D2": 6.3,
+    "D3": 5.3,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 78.67,
+  "modelId": "gpt6-astra-high"
 }

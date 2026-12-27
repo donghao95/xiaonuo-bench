@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "creator-hub-GPT-6.2-Sol-20261227-054420-0e427094",
-  "verifiedAt": "2026-12-27T12:32:40.074715+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "creator-hub",
   "suiteName": "创作者顾问工作台",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.2 Sol",
+  "model": "GPT-6.2 Sol (High)",
   "effort": "high",
   "harness": "codex",
   "resolvedModel": "gpt-6.2-sol",
@@ -61,12 +61,28 @@
       "C_quality": 19.5,
       "total_objective_70": 50.94
     },
-    "excerpt": "[score_run] case-01 (gpt-6.2 sol(high)): A=20.96/30  B=10.48/15  C=19.50/25  => 客观总分=50.94/70  (耗时 40.4s)"
+    "excerpt": "[score_run] case-01 (gpt-6.2 sol(high)): A=20.96/30  B=10.48/15  C=19.50/25  => 客观总分=50.94/70  (耗时 40.4s)",
+    "finalizedBreakdown": {
+      "A": 20.96,
+      "B1": 3.49,
+      "B2": 6.99,
+      "C1": 6.4,
+      "C2": 5.5,
+      "C3": 7.6,
+      "firstPaintMs": 115.4,
+      "endToEndMin": 11.7
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 26.4,
+    "D1": 9.1,
+    "D2": 8.6,
+    "D3": 8.7,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 77.34,
+  "modelId": "gpt62-sol-high"
 }

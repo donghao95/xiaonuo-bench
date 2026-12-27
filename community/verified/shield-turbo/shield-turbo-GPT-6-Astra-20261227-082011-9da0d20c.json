@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "shield-turbo-GPT-6-Astra-20261227-082011-9da0d20c",
-  "verifiedAt": "2026-12-27T12:01:17.774276+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "shield-turbo",
   "suiteName": "疾风铁盾 · 性能压榨与安全加固",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6 Astra",
+  "model": "GPT-6 Astra (Ultra)",
   "effort": "ultra",
   "harness": "codex",
   "resolvedModel": "gpt-6-astra",
@@ -54,19 +54,35 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 43.0,
+    "objectiveScore": 43.15,
     "breakdown": {
       "A_performance": 16.98,
       "B_conservation_efficiency": 5.32,
       "C_redteam_security": 20.7,
       "total_objective_70": 43.0
     },
-    "excerpt": "[EVALUATED] case-01 -> 客观总分=43.00/70 (A=16.98/32, B=5.32/10, C=20.70/28)"
+    "excerpt": "[EVALUATED] case-01 -> 客观总分=43.00/70 (A=16.98/32, B=5.32/10, C=20.70/28)",
+    "finalizedBreakdown": {
+      "A": 17.12,
+      "B1": 3.96,
+      "B2": 1.37,
+      "C1": 8.7,
+      "C2": 9.0,
+      "C3": 3.0,
+      "speedup": 69.3,
+      "endToEndMin": 13.4
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 24.8,
+    "D1": 9.0,
+    "D2": 8.4,
+    "D3": 7.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 67.95,
+  "modelId": "gpt6-astra-ultra"
 }

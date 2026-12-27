@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "legacy-rescue-GPT-6.1-Terra-20261227-064015-pack-202",
-  "verifiedAt": "2026-12-27T12:53:20.479839+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "legacy-rescue",
   "suiteName": "遗留救火 · 复杂暗病排障",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.1 Terra",
+  "model": "GPT-6.1 Terra (Ultra)",
   "effort": "ultra",
   "harness": "codex",
   "resolvedModel": "gpt-6.1-terra",
@@ -54,7 +54,7 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 3.98,
+    "objectiveScore": 3.97,
     "breakdown": {
       "objective_score": 3.975,
       "objective_max": 80.0,
@@ -70,12 +70,31 @@
       "C2_score": 5.333,
       "T_score": 0.03
     },
-    "excerpt": "-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0181 err=钱包余额不足\n2026-12-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0161 err=钱包余额不足\n2026-12-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0086 err=钱包余额不足\n2026-12-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-P-B14 err=钱包余额不足\n2026-12-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-F88867 err=钱包余额不足\n2026-12-27 20:53:10 [INFO] yunce.jobs.dlq: dlq_retry: inv=INV-P-B16 retry=2 failed=钱包余额不足\n2026-12-27 20:53:10 [INFO] yunce.jobs.dlq: dlq_retry: inv=INV-P-B16 retry=3 failed=钱包余额不足\n2026-12-27 20:53:11 [INFO] yunce.jobs.metering: metering_flush: flushed 1 events, total_qty=3333"
+    "excerpt": "-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0181 err=钱包余额不足\n2026-12-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0161 err=钱包余额不足\n2026-12-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202611-0086 err=钱包余额不足\n2026-12-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-P-B14 err=钱包余额不足\n2026-12-27 20:53:10 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-F88867 err=钱包余额不足\n2026-12-27 20:53:10 [INFO] yunce.jobs.dlq: dlq_retry: inv=INV-P-B16 retry=2 failed=钱包余额不足\n2026-12-27 20:53:10 [INFO] yunce.jobs.dlq: dlq_retry: inv=INV-P-B16 retry=3 failed=钱包余额不足\n2026-12-27 20:53:11 [INFO] yunce.jobs.metering: metering_flush: flushed 1 events, total_qty=3333",
+    "finalizedBreakdown": {
+      "A": 0.84,
+      "A1": 0.82,
+      "A2": 0.02,
+      "B": -3.0,
+      "C": 8.24,
+      "C1": 2.91,
+      "C2": 5.33,
+      "T": 0.03,
+      "penaltyFactor": 0.65,
+      "elapsedMin": 6.73,
+      "audit": "通过"
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 6.6,
+    "D1": 2.2,
+    "D2": 3.2,
+    "D3": 1.2,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 10.57,
+  "modelId": "gpt61-terra-ultra"
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "stream-forge-GPT-6.2-Sol-20261227-072743-pack-202",
-  "verifiedAt": "2026-12-27T14:13:42.772503+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "stream-forge",
   "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.2 Sol",
+  "model": "GPT-6.2 Sol (Ultra)",
   "effort": "ultra",
   "harness": "codex",
   "resolvedModel": "gpt-6.2-sol",
@@ -59,12 +59,28 @@
       "E_efficiency_pace": 8.6,
       "total_objective_80": 36.6
     },
-    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=36.60/80 [Core=28.00/55 (cap=severe_shortboard), M1=1.61, M2=14.09, M3=11.21, M4=11.00, E=8.60/25]"
+    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=36.60/80 [Core=28.00/55 (cap=severe_shortboard), M1=1.61, M2=14.09, M3=11.21, M4=11.00, E=8.60/25]",
+    "finalizedBreakdown": {
+      "core": 28.0,
+      "M1": 1.62,
+      "M2": 14.21,
+      "M3": 11.21,
+      "M4": 11.0,
+      "E": 8.6,
+      "shortboard": "severe_shortboard",
+      "endToEndMin": 15.7
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 16.4,
+    "D1": 6.6,
+    "D2": 5.7,
+    "D3": 4.1,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 53.0,
+  "modelId": "gpt62-sol-ultra"
 }

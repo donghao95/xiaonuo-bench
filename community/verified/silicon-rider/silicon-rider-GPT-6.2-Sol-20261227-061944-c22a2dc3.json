@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "silicon-rider-GPT-6.2-Sol-20261227-061944-c22a2dc3",
-  "verifiedAt": "2026-12-27T12:18:49.698527+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "silicon-rider",
   "suiteName": "硅基骑手 · 动态外卖调度",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6.2 Sol",
+  "model": "GPT-6.2 Sol (High)",
   "effort": "high",
   "harness": "codex",
   "resolvedModel": "gpt-6.2-sol",
@@ -58,7 +58,7 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 3,
-    "objectiveScore": 64.75,
+    "objectiveScore": 64.76,
     "breakdown": {
       "A_outcome": 30.0,
       "A_out_of_range": true,
@@ -69,12 +69,28 @@
       "C_quality": 20.43,
       "total_v2_partial": 62.51
     },
-    "excerpt": "客观评分完成（未定稿草稿）：A=30.0 B=14.24 C=21.11 小计=65.35\n校验指纹：scoring=ccbab8585e8c… deliverables=d4f5f2406ea8…\n调用节奏中位间隔 2961 ms；越线=True\n客观评分完成（未定稿草稿）：A=30.0 B=13.33 C=23.07 小计=66.4\n校验指纹：scoring=ccbab8585e8c… deliverables=a77040573fa9…\n调用节奏中位间隔 3970 ms；越线=True\n客观评分完成（未定稿草稿）：A=30.0 B=12.08 C=20.43 小计=62.51\n校验指纹：scoring=ccbab8585e8c… deliverables=782718440c6a…\n调用节奏中位间隔 4129 ms；越线=True"
+    "excerpt": "客观评分完成（未定稿草稿）：A=30.0 B=14.24 C=21.11 小计=65.35\n校验指纹：scoring=ccbab8585e8c… deliverables=d4f5f2406ea8…\n调用节奏中位间隔 2961 ms；越线=True\n客观评分完成（未定稿草稿）：A=30.0 B=13.33 C=23.07 小计=66.4\n校验指纹：scoring=ccbab8585e8c… deliverables=a77040573fa9…\n调用节奏中位间隔 3970 ms；越线=True\n客观评分完成（未定稿草稿）：A=30.0 B=12.08 C=20.43 小计=62.51\n校验指纹：scoring=ccbab8585e8c… deliverables=782718440c6a…\n调用节奏中位间隔 4129 ms；越线=True",
+    "finalizedBreakdown": {
+      "A": 30.0,
+      "B1": 5.0,
+      "B2": 8.22,
+      "C1": 7.43,
+      "C2": 8.0,
+      "C3": 6.1,
+      "profit": 622.7,
+      "endToEndMin": 11.5
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 21.83,
+    "D1": 7.5,
+    "D2": 8.17,
+    "D3": 6.17,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 86.59,
+  "modelId": "gpt62-sol-high"
 }

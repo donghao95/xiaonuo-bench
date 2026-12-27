@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "submissionId": "global-settle-GPT-6-Astra-20261227-054753-abee2616",
-  "verifiedAt": "2026-12-27T12:10:04.165905+00:00",
-  "status": "verified_objective",
+  "verifiedAt": "2026-12-27T17:18:25.192394+00:00",
+  "status": "verified_full",
   "suite": "global-settle",
   "suiteName": "多国清结算与全球财资",
   "suiteVersion": "1.0.0",
-  "model": "GPT-6 Astra",
+  "model": "GPT-6 Astra (High)",
   "effort": "high",
   "harness": "codex",
   "resolvedModel": "gpt-6-astra",
@@ -54,19 +54,35 @@
     "status": "passed",
     "exitCode": 0,
     "casesEvaluated": 1,
-    "objectiveScore": 40.55,
+    "objectiveScore": 41.28,
     "breakdown": {
       "A_outcome": 16.1,
       "B_efficiency": 12.05,
       "C_quality": 12.4,
       "total_objective_70": 40.55
     },
-    "excerpt": "压测计分完成 [GPT-6 Astra(high)]：A=16.10/30 (A1=7.00, A2=1.50, A3=5.60, A4=2.00)  B=12.05/15 (B1=4.00, B2=8.05)  C=12.40/25 (C1=5.50, C2=4.50, C3=2.40)  客观小计=40.55/70"
+    "excerpt": "压测计分完成 [GPT-6 Astra(high)]：A=16.10/30 (A1=7.00, A2=1.50, A3=5.60, A4=2.00)  B=12.05/15 (B1=4.00, B2=8.05)  C=12.40/25 (C1=5.50, C2=4.50, C3=2.40)  客观小计=40.55/70",
+    "finalizedBreakdown": {
+      "A": 16.1,
+      "B1": 4.73,
+      "B2": 8.05,
+      "C1": 5.5,
+      "C2": 4.5,
+      "C3": 2.4,
+      "stressSec": 25.5,
+      "endToEndMin": 6.9
+    }
   },
   "blind": {
-    "status": "pending",
-    "score": null,
-    "judges": []
+    "status": "completed",
+    "score": 17.4,
+    "D1": 6.6,
+    "D2": 5.2,
+    "D3": 5.6,
+    "judges": [
+      "gemini-4-neon"
+    ]
   },
-  "totalScore": null
+  "totalScore": 58.68,
+  "modelId": "gpt6-astra-high"
 }
