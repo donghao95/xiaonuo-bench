@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.1-Terra-20261227-220023-c028561c",
+  "submittedAt": "2026-12-27T22:00:23.413035+00:00",
+  "suite": "silicon-rider",
+  "suiteDir": "benchmarks/silicon-rider-xiaonuo",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "packId": "c028561c2bea",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveFile": "silicon-rider-GPT-6.1-Terra-20261227-220023-c028561c.tar.gz",
+  "archiveSha256": "e3d105c660ab01368b2fa7e86fcf66bcb4583496575528d5b6d80e0078e8c374",
+  "archiveSizeBytes": 912361,
+  "hasBlindMap": true,
+  "note": "",
+  "precheck": {
+    "fileCount": 22,
+    "hasSealed": true,
+    "hasReadable": true,
+    "hasTokenUsage": true,
+    "sessionLogCount": 4,
+    "detectedModels": [],
+    "suspectHits": [],
+    "warnings": [],
+    "precheckPassed": true
+  },
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.1-Terra-20261227-220023-c028561c.tar.gz"
+}
