@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "global-settle-GPT-6.1-Sol-20261227-055746-205f67fb",
+  "verifiedAt": "2026-12-27T12:11:03.213381+00:00",
+  "status": "verified_objective",
+  "suite": "global-settle",
+  "suiteName": "多国清结算与全球财资",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol",
+  "effort": "high",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T05:57:46.291657+00:00",
+  "packId": "205f67fb3fd9",
+  "seedIndices": null,
+  "archiveSha256": "558c2191c1b836d0d28deded47bc1e12ec048685f8230c050458d8e259f116df",
+  "sha256Matched": true,
+  "archiveSizeBytes": 284954,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/global-settle-GPT-6.1-Sol-20261227-055746-205f67fb.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/46",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 23,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=high"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供可获取的本次连续三轮会话准确累计词元与缓存统计；全部保留 null，未估算或猜测。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 54.57,
+    "breakdown": {
+      "A_outcome": 20.1,
+      "B_efficiency": 12.97,
+      "C_quality": 21.5,
+      "total_objective_70": 54.57
+    },
+    "excerpt": "压测计分完成 [GPT-6.1 Sol(high)]：A=20.10/30 (A1=7.00, A2=5.50, A3=5.60, A4=2.00)  B=12.97/15 (B1=3.97, B2=9.00)  C=21.50/25 (C1=9.00, C2=4.50, C3=8.00)  客观小计=54.57/70"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

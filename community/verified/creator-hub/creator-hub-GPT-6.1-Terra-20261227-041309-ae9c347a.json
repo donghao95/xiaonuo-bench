@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6.1-Terra-20261227-041309-ae9c347a",
+  "verifiedAt": "2026-12-27T12:26:50.439292+00:00",
+  "status": "verified_objective",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T04:13:09.147585+00:00",
+  "packId": "ae9c347a0714",
+  "seedIndices": null,
+  "archiveSha256": "93009d6ae54fd2abd25f6bd7bb6807222d574e2f850804454eb1fd5dcbcf5891",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1530429,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6.1-Terra-20261227-041309-ae9c347a.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/19",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 35,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=low"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主无法获取本轮准确累计词元统计，故保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 40.3,
+    "breakdown": {
+      "A_outcome": 17.12,
+      "B_efficiency": 8.56,
+      "C_quality": 14.62,
+      "total_objective_70": 40.3
+    },
+    "excerpt": "[score_run] case-01 (gpt-6.1 terra(low)): A=17.12/30  B=8.56/15  C=14.62/25  => 客观总分=40.30/70  (耗时 75.4s)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

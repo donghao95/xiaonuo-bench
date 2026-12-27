@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "stream-forge-GPT-6.2-Sol-20261227-040254-pack-202",
+  "verifiedAt": "2026-12-27T13:27:37.486792+00:00",
+  "status": "verified_objective",
+  "suite": "stream-forge",
+  "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T04:02:54.670121+00:00",
+  "packId": "pack-20261227-120251-91bc431f",
+  "seedIndices": null,
+  "archiveSha256": "f2e1455cef7d830d740b35096b494ce3c40c5e0f1d59f1653b0dec817190e1d5",
+  "sha256Matched": true,
+  "archiveSizeBytes": 168637,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/stream-forge-GPT-6.2-Sol-20261227-040254-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/12",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 44,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.2-sol",
+      "effort=low"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "unavailable",
+      "note": "宿主未提供可核实的本轮累计词元统计，全部保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 21.65,
+    "breakdown": {
+      "E_efficiency_pace": 1.22,
+      "total_objective_80": 21.65
+    },
+    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=21.65/80 [Core=20.43/55 (cap=severe_shortboard(under_limit)), M1=1.43, M2=8.19, M3=10.81, M4=0.00, E=1.22/25]"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

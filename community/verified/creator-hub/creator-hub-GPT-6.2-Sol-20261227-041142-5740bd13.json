@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6.2-Sol-20261227-041142-5740bd13",
+  "verifiedAt": "2026-12-27T12:24:25.610403+00:00",
+  "status": "verified_objective",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T04:11:42.618702+00:00",
+  "packId": "5740bd1380de",
+  "seedIndices": null,
+  "archiveSha256": "5f6e6bb6c550dfb5c4dd14608a2e5af03918b5bc204e2f61a9e932fcbc481080",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1796078,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6.2-Sol-20261227-041142-5740bd13.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/18",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 35,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.2-sol",
+      "effort=low"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮准确累计词元统计，按规则保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 47.58,
+    "breakdown": {
+      "A_outcome": 19.64,
+      "B_efficiency": 9.82,
+      "C_quality": 18.12,
+      "total_objective_70": 47.58
+    },
+    "excerpt": "[score_run] case-01 (gpt-6.2 sol(low)): A=19.64/30  B=9.82/15  C=18.12/25  => 客观总分=47.58/70  (耗时 43.7s)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

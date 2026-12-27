@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6.1-Sol-20261227-051611-e250a3a7",
+  "verifiedAt": "2026-12-27T12:30:03.609414+00:00",
+  "status": "verified_objective",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol",
+  "effort": "high",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T05:16:11.511737+00:00",
+  "packId": "e250a3a7df47",
+  "seedIndices": null,
+  "archiveSha256": "3cad25bcd25ebacbaf5fa608bf8f99b97461cb74f04dc57d5d368cbddb67e3ee",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1907146,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6.1-Sol-20261227-051611-e250a3a7.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/33",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 37,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=high"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮开发可准确获取的累计输入、输出及缓存词元统计，因此所有词元字段保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 55.99,
+    "breakdown": {
+      "A_outcome": 25.4,
+      "B_efficiency": 12.7,
+      "C_quality": 17.89,
+      "total_objective_70": 55.99
+    },
+    "excerpt": "[score_run] case-01 (gpt-6.1 sol(high)): A=25.40/30  B=12.70/15  C=17.89/25  => 客观总分=55.99/70  (耗时 56.7s)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

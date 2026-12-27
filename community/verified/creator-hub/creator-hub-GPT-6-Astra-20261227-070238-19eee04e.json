@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6-Astra-20261227-070238-19eee04e",
+  "verifiedAt": "2026-12-27T12:34:17.862583+00:00",
+  "status": "verified_objective",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra",
+  "effort": "ultra",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T07:02:38.204986+00:00",
+  "packId": "19eee04e580d",
+  "seedIndices": null,
+  "archiveSha256": "020a55e9d0b42387dd0305535d07e66eb31bc7ce9a3e0a7870ce7e16f54ecc53",
+  "sha256Matched": true,
+  "archiveSizeBytes": 2945027,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6-Astra-20261227-070238-19eee04e.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/56",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 37,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=ultra"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供可读取的本轮准确累计词元统计，无法核实输入、输出及缓存用量；按规则保留 null，未做估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 36.4,
+    "breakdown": {
+      "A_outcome": 12.85,
+      "B_efficiency": 6.42,
+      "C_quality": 17.13,
+      "total_objective_70": 36.4
+    },
+    "excerpt": "[score_run] case-01 (gpt-6 astra(ultra)): A=12.85/30  B=6.42/15  C=17.13/25  => 客观总分=36.40/70  (耗时 48.6s)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

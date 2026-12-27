@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "stream-forge-GPT-6-Astra-20261227-095151-pack-202",
+  "verifiedAt": "2026-12-27T14:18:46.371858+00:00",
+  "status": "verified_objective",
+  "suite": "stream-forge",
+  "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra",
+  "effort": "ultra",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T09:51:51.586584+00:00",
+  "packId": "pack-20261227-175147-b333da5f",
+  "seedIndices": null,
+  "archiveSha256": "1cd0c59a095754039fb59b159fd92a0caee103786bc26ff2efb98acd7c5b22d0",
+  "sha256Matched": true,
+  "archiveSizeBytes": 371213,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/stream-forge-GPT-6-Astra-20261227-095151-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/77",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 44,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=ultra"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供可读取的本轮准确累计词元统计；遵照规则未读取会话日志，全部词元计数保留 null，未估算或猜测。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 49.59,
+    "breakdown": {
+      "E_efficiency_pace": 11.59,
+      "total_objective_80": 49.59
+    },
+    "excerpt": "客观分定稿完成 (现场实测): total_objective_80=49.59/80 [Core=38.00/55 (cap=shortboard), M1=8.05, M2=12.79, M3=11.21, M4=11.00, E=11.59/25]"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.1-Terra-20261227-092558-bf439548",
+  "verifiedAt": "2026-12-27T12:02:26.840653+00:00",
+  "status": "verified_objective",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra",
+  "effort": "ultra",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T09:25:58.496592+00:00",
+  "packId": "bf4395485857",
+  "seedIndices": null,
+  "archiveSha256": "1e0589be0c42efccde81c1c4de22b2bdaa43d1878158f806935df494acc2474a",
+  "sha256Matched": true,
+  "archiveSizeBytes": 299676,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.1-Terra-20261227-092558-bf439548.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/73",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 52,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=ultra"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮准确累计词元统计，故各词元字段保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 26.45,
+    "breakdown": {
+      "A_performance": 9.97,
+      "B_conservation_efficiency": 4.91,
+      "C_redteam_security": 11.57,
+      "total_objective_70": 26.45
+    },
+    "excerpt": "[EVALUATED] case-01 -> 客观总分=26.45/70 (A=9.97/32, B=4.91/10, C=11.57/28)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

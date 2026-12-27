@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6-Astra-20261227-040033-53fb4f81",
+  "verifiedAt": "2026-12-27T12:22:59.176031+00:00",
+  "status": "verified_objective",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T04:00:33.281482+00:00",
+  "packId": "53fb4f81e807",
+  "seedIndices": null,
+  "archiveSha256": "24dbb33f6077dcc873acd4594539b299b61d81ac14413f40505a5fb9c020b19c",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1509338,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6-Astra-20261227-040033-53fb4f81.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/11",
+  "note": "原始公开冒烟和首度封包因无头浏览器超时未通过。独立空白页复现后切换到本机 Chrome，由总控使用官方 --repack 校验代码哈希并恢复封包，未改动答卷或重跑。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 37,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=low"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮准确累计词元统计，故各项保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 25.87,
+    "breakdown": {
+      "A_outcome": 6.84,
+      "B_efficiency": 3.42,
+      "C_quality": 15.61,
+      "total_objective_70": 25.87
+    },
+    "excerpt": "[score_run] case-01 (gpt-6 astra(low)): A=6.84/30  B=3.42/15  C=15.61/25  => 客观总分=25.87/70  (耗时 37.3s)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

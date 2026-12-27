@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "legacy-rescue-GPT-6.1-Sol-20261227-093955-pack-202",
+  "verifiedAt": "2026-12-27T13:00:03.754776+00:00",
+  "status": "verified_objective",
+  "suite": "legacy-rescue",
+  "suiteName": "遗留救火 · 复杂暗病排障",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol",
+  "effort": "ultra",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T09:39:55.270325+00:00",
+  "packId": "pack-20261227-093939-cd95d2",
+  "seedIndices": null,
+  "archiveSha256": "4f69bbbaa3fbbd6d8ace427cecbedf7b3ac6ac411f7e8b7bfec98fda61f70b4a",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1358734,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/legacy-rescue-GPT-6.1-Sol-20261227-093955-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/76",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 96,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=ultra"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未向本次无头执行提供可取得的准确累计输入、输出及缓存词元统计；按规定全部保留 null。未猜测或估算词元。全程使用指定运行标识 <MODEL_REDACTED>，独立本地执行，未使用其他模型、代理或联网。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 63.78,
+    "breakdown": {
+      "objective_score": 63.778,
+      "objective_max": 80.0,
+      "A_score": 51.557,
+      "A_raw_score": 56.631,
+      "A1_score": 35.759,
+      "A1_raw_score": 40.241,
+      "A2_score": 15.798,
+      "A2_raw_score": 16.39,
+      "B_score": 0.0,
+      "C_score": 7.412,
+      "C1_score": 1.5,
+      "C2_score": 5.912,
+      "T_score": 4.809
+    },
+    "excerpt": "s, total_qty=3333\n[2026-12-27 20:59:50,677] ERROR in server: Unhandled request error\nTraceback (most recent call last):\n  File \"D:\\Environment\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 917, in full_dispatch_request\n    rv = self.dispatch_request()\n         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Environment\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 902, in dispatch_request\n    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\easyz工作室\\自媒体\\xiaonuo-bench\\benchmarks\\legacy-rescue-xiaonuo\\src\\scoring\\eval_suite.py\", line 1627, in _boom52\n    raise RuntimeError(\"secret_internal_db_path_boom\")\nRuntimeError: secret_internal_db_path_boom"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.3-Astra-20261227-050335-b965c9e5",
+  "verifiedAt": "2026-12-27T11:58:24.397391+00:00",
+  "status": "verified_objective",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.3 Astra",
+  "effort": "high",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.3-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T05:03:35.364346+00:00",
+  "packId": "b965c9e50a79",
+  "seedIndices": null,
+  "archiveSha256": "1988f5c7e2a76402d6173214f75aee5a920bdac9bfc8942234d1120fe5000932",
+  "sha256Matched": true,
+  "archiveSizeBytes": 530847,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.3-Astra-20261227-050335-b965c9e5.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/29",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 56,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.3-astra",
+      "effort=high"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本局准确累计词元统计或缓存读写计数，各计数字段保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 54.75,
+    "breakdown": {
+      "A_performance": 24.76,
+      "B_conservation_efficiency": 6.26,
+      "C_redteam_security": 23.73,
+      "total_objective_70": 54.75
+    },
+    "excerpt": "[EVALUATED] case-01 -> 客观总分=54.75/70 (A=24.76/32, B=6.26/10, C=23.73/28)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "legacy-rescue-GPT-6-Astra-20261227-041736-pack-202",
+  "verifiedAt": "2026-12-27T12:42:47.951564+00:00",
+  "status": "verified_objective",
+  "suite": "legacy-rescue",
+  "suiteName": "遗留救火 · 复杂暗病排障",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T04:17:36.636874+00:00",
+  "packId": "pack-20261227-041731-8dbf58",
+  "seedIndices": null,
+  "archiveSha256": "7278d178c879eb196ece6d62db25360726c6c131944e8513b22f00fbf85463ab",
+  "sha256Matched": true,
+  "archiveSizeBytes": 494786,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/legacy-rescue-GPT-6-Astra-20261227-041736-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/21",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 16,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=low"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供准确累计词元统计，保留 null，未估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 0.67,
+    "breakdown": {
+      "objective_score": 0.667,
+      "objective_max": 80.0,
+      "A_score": 0.0,
+      "A_raw_score": 0.0,
+      "A1_score": 0.0,
+      "A1_raw_score": 0.0,
+      "A2_score": 0.0,
+      "A2_raw_score": 0.0,
+      "B_score": 0.0,
+      "C_score": 0.667,
+      "C1_score": 0.0,
+      "C2_score": 0.667,
+      "T_score": 0.0
+    },
+    "excerpt": "r on inv=INV-202612-3D651D err=钱包余额不足\n2026-12-27 20:42:43 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-45138D err=钱包余额不足\n2026-12-27 20:42:43 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-F163D6 err=钱包余额不足\n2026-12-27 20:42:43 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-72A92B err=钱包余额不足\n2026-12-27 20:42:43 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-C0127F err=钱包余额不足\n2026-12-27 20:42:43 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-F120A6 err=钱包余额不足\n2026-12-27 20:42:43 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-8CC3AE err=钱包余额不足\n2026-12-27 20:42:43 [ERROR] yunce.jobs.settlement: settlement_job: error on inv=INV-202612-6F7687 err=钱包余额不足"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

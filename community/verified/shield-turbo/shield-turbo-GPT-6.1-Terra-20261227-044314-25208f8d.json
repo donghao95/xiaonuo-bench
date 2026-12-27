@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.1-Terra-20261227-044314-25208f8d",
+  "verifiedAt": "2026-12-27T11:58:01.419708+00:00",
+  "status": "verified_objective",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T04:43:14.056820+00:00",
+  "packId": "25208f8d08a4",
+  "seedIndices": null,
+  "archiveSha256": "4241e819e85e7dfbb2172c0a32b7d88e0c03d067b0061aa9b89f7ec6e17b1a22",
+  "sha256Matched": true,
+  "archiveSizeBytes": 207956,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.1-Terra-20261227-044314-25208f8d.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/26",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 52,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=low"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "请填写本轮消耗的词元统计；若宿主环境无法获取，请保留 null 并在 note 中说明原因"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 8.17,
+    "breakdown": {
+      "A_performance": 0.17,
+      "B_conservation_efficiency": 5.0,
+      "C_redteam_security": 3.0,
+      "total_objective_70": 8.17
+    },
+    "excerpt": "[EVALUATED] case-01 -> 客观总分=8.17/70 (A=0.17/32, B=5.00/10, C=3.00/28)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.3-Astra-20261227-065011-b5e184d0",
+  "verifiedAt": "2026-12-27T12:00:50.755086+00:00",
+  "status": "verified_objective",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.3 Astra",
+  "effort": "ultra",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.3-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T06:50:11.263631+00:00",
+  "packId": "b5e184d0def3",
+  "seedIndices": null,
+  "archiveSha256": "70507a07360da7f652ec704e0ac132e027736a8706cf0f7485b18d1b21fbd187",
+  "sha256Matched": true,
+  "archiveSizeBytes": 617289,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.3-Astra-20261227-065011-b5e184d0.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/53",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 56,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.3-astra",
+      "effort=ultra"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本局可核实的累计输入、输出及缓存词元统计，所有计数字段均保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 53.14,
+    "breakdown": {
+      "A_performance": 23.22,
+      "B_conservation_efficiency": 6.19,
+      "C_redteam_security": 23.73,
+      "total_objective_70": 53.14
+    },
+    "excerpt": "[EVALUATED] case-01 -> 客观总分=53.14/70 (A=23.22/32, B=6.19/10, C=23.73/28)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

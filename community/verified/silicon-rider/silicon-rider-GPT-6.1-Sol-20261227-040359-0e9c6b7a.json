@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.1-Sol-20261227-040359-0e9c6b7a",
+  "verifiedAt": "2026-12-27T12:15:53.628228+00:00",
+  "status": "verified_objective",
+  "suite": "silicon-rider",
+  "suiteName": "硅基骑手 · 动态外卖调度",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T04:03:59.855126+00:00",
+  "packId": "0e9c6b7a9b55",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveSha256": "2e648b2d0d83b8cf41acce92661e19a8c76a7b7a89c07fafc333bf1f57ef3291",
+  "sha256Matched": true,
+  "archiveSizeBytes": 206312,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.1-Sol-20261227-040359-0e9c6b7a.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/13",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 24,
+    "sessionLogCount": 6,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=low"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境未提供准确累计词元用量，保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 3,
+    "objectiveScore": 13.87,
+    "breakdown": {
+      "A_outcome": 0.0,
+      "A_out_of_range": false,
+      "B_efficiency": 0.0,
+      "C1_constraint9": 0.0,
+      "C2_state8": 8.0,
+      "C3_path8": 5.87,
+      "C_quality": 13.87,
+      "total_v2_partial": 13.87
+    },
+    "excerpt": "客观评分完成（未定稿草稿）：A=0.0 B=0.0 C=13.87 小计=13.87\n校验指纹：scoring=ccbab8585e8c… deliverables=3a11b2c0c3b8…\n调用节奏中位间隔 None ms；越线=False\n客观评分完成（未定稿草稿）：A=0.0 B=None C=13.87 小计=None\n校验指纹：scoring=ccbab8585e8c… deliverables=ff29706b2ea1…\n调用节奏中位间隔 None ms；越线=False\n客观评分完成（未定稿草稿）：A=0.0 B=None C=13.87 小计=None\n校验指纹：scoring=ccbab8585e8c… deliverables=e014ebe57f4b…\n调用节奏中位间隔 None ms；越线=False"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}

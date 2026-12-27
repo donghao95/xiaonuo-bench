@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.2-Sol-20261227-093635-21c6a95d",
+  "verifiedAt": "2026-12-27T12:03:01.431455+00:00",
+  "status": "verified_objective",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol",
+  "effort": "ultra",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T09:36:35.906665+00:00",
+  "packId": "21c6a95d446e",
+  "seedIndices": null,
+  "archiveSha256": "8974868aea6f20672818c474f03e8285cd89df45c858c79fc8c472157a82efa2",
+  "sha256Matched": true,
+  "archiveSizeBytes": 732694,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.2-Sol-20261227-093635-21c6a95d.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/74",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 56,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.2-sol",
+      "effort=ultra"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "本轮宿主未提供可读取的准确累计词元统计，按协议保留 null，未进行估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "exitCode": 0,
+    "casesEvaluated": 1,
+    "objectiveScore": 46.58,
+    "breakdown": {
+      "A_performance": 20.44,
+      "B_conservation_efficiency": 5.44,
+      "C_redteam_security": 20.7,
+      "total_objective_70": 46.58
+    },
+    "excerpt": "[EVALUATED] case-01 -> 客观总分=46.58/70 (A=20.44/32, B=5.44/10, C=20.70/28)"
+  },
+  "blind": {
+    "status": "pending",
+    "score": null,
+    "judges": []
+  },
+  "totalScore": null
+}
