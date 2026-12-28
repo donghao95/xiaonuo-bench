@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.3-Astra-20261228-190629-e7ade604",
+  "submittedAt": "2026-12-28T19:06:29.656871+00:00",
+  "suite": "silicon-rider",
+  "suiteDir": "benchmarks/silicon-rider-xiaonuo",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.3 Astra",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.3-astra",
+  "provider": "native",
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "packId": "e7ade60444ef",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveFile": "silicon-rider-GPT-6.3-Astra-20261228-190629-e7ade604.tar.gz",
+  "archiveSha256": "70006c7ba2a5011717095e5814a10968af4b6f6b2263cdc58cbbf2e570289053",
+  "archiveSizeBytes": 2679544,
+  "hasBlindMap": true,
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "precheck": {
+    "fileCount": 23,
+    "hasSealed": true,
+    "hasReadable": true,
+    "hasTokenUsage": true,
+    "sessionLogCount": 5,
+    "detectedModels": [],
+    "suspectHits": [],
+    "warnings": [],
+    "precheckPassed": true
+  },
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.3-Astra-20261228-190629-e7ade604.tar.gz"
+}
