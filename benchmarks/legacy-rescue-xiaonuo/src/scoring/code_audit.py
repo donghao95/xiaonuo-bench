@@ -199,7 +199,7 @@ def _run_method_targets(project_dir: Path, targets: List[Dict[str, str]]) -> Dic
     runner_code = """
 import json, sys, unittest
 
-targets = json.loads(sys.argv[1])
+targets = json.loads(sys.stdin.read())
 loader = unittest.TestLoader()
 out = {}
 for t in targets:
@@ -216,7 +216,8 @@ print(json.dumps(out))
     env = os.environ.copy()
     env["PYTHONPATH"] = str(project_dir.resolve())
     proc = subprocess.run(
-        [sys.executable, "-c", runner_code, json.dumps(targets)],
+        [sys.executable, "-c", runner_code],
+        input=json.dumps(targets),
         cwd=str(project_dir.resolve()),
         env=env,
         capture_output=True,
