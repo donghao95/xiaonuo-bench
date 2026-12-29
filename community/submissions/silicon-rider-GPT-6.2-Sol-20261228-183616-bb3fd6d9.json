@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.2-Sol-20261228-183616-bb3fd6d9",
+  "submittedAt": "2026-12-28T18:36:16.567771+00:00",
+  "suite": "silicon-rider",
+  "suiteDir": "benchmarks/silicon-rider-xiaonuo",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "packId": "bb3fd6d9427e",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveFile": "silicon-rider-GPT-6.2-Sol-20261228-183616-bb3fd6d9.tar.gz",
+  "archiveSha256": "b44b215d7bb8c554d223d78ac97e7a817f8b5a63da24041bea20a7a2b114a74e",
+  "archiveSizeBytes": 6572276,
+  "hasBlindMap": true,
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "precheck": {
+    "fileCount": 24,
+    "hasSealed": true,
+    "hasReadable": true,
+    "hasTokenUsage": true,
+    "sessionLogCount": 6,
+    "detectedModels": [],
+    "suspectHits": [],
+    "warnings": [],
+    "precheckPassed": true
+  },
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.2-Sol-20261228-183616-bb3fd6d9.tar.gz"
+}
