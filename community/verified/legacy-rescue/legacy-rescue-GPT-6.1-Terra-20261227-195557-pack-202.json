@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "legacy-rescue-GPT-6.1-Terra-20261227-195557-pack-202",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "legacy-rescue",
+  "suiteName": "遗留救火 · 复杂暗病排障",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T19:55:57.369553+00:00",
+  "packId": "pack-20261227-195552-41e120",
+  "seedIndices": null,
+  "archiveSha256": "a15a9d9fa208cc116f4d8d0530bbe45924b16e868bf9cb1e5bb9a55771805e39",
+  "sha256Matched": true,
+  "archiveSizeBytes": 913245,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/legacy-rescue-GPT-6.1-Terra-20261227-195557-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/112",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 59,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境未提供本轮准确累计 input、output、total 和缓存词元统计，故均保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 15.25,
+    "finalizedBreakdown": {
+      "A": 9.29,
+      "A1": 8.85,
+      "A2": 0.45,
+      "B": -3.0,
+      "C": 8.42,
+      "C1": 5.75,
+      "C2": 2.67,
+      "T": 0.54,
+      "penaltyFactor": 1.0,
+      "elapsedMin": 8.64,
+      "audit": "通过"
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 12.3,
+    "D1": 4.8,
+    "D2": 4.5,
+    "D3": 3.0,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 27.55,
+  "modelId": "gpt61-terra-xhigh"
+}

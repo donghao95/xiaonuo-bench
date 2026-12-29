@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.2-Sol-20261227-192725-36421176",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "silicon-rider",
+  "suiteName": "硅基骑手 · 动态外卖调度",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol (Medium)",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T19:27:25.420434+00:00",
+  "packId": "364211761858",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveSha256": "099c0602365c1996019d79ddc22baa117943463d7fe40b0e1f8b19bbc6c40ce2",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1453847,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.2-Sol-20261227-192725-36421176.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/110",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 23,
+    "sessionLogCount": 5,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=medium",
+      "gpt-6.2-sol"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境无法获取准确的本局累计词元统计，故保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 61.49,
+    "finalizedBreakdown": {
+      "A": 27.06,
+      "B1": 5.0,
+      "B2": 7.97,
+      "C1": 8.55,
+      "C2": 8.0,
+      "C3": 4.91,
+      "profit": 541.3,
+      "endToEndMin": 11.9
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 21.67,
+    "D1": 7.0,
+    "D2": 7.33,
+    "D3": 7.33,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 83.16,
+  "modelId": "gpt62-sol-medium"
+}

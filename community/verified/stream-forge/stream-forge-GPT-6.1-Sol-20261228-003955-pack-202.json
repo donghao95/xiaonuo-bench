@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "stream-forge-GPT-6.1-Sol-20261228-003955-pack-202",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "stream-forge",
+  "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T00:39:55.754984+00:00",
+  "packId": "pack-20261228-083952-83f7fb2c",
+  "seedIndices": null,
+  "archiveSha256": "56326fa9b92ad7df78f1868a2161cf8950d22668174d229ce41d738ad7c8b218",
+  "sha256Matched": true,
+  "archiveSizeBytes": 788496,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/stream-forge-GPT-6.1-Sol-20261228-003955-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/146",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 45,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未向本局提供可取得的准确累计输入、输出及缓存词元计数；按规则全部保留 null，未猜测或估算，也未读取其他运行或会话日志。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 53.36,
+    "finalizedBreakdown": {
+      "core": 45.57,
+      "M1": 9.11,
+      "M2": 14.84,
+      "M3": 10.62,
+      "M4": 11.0,
+      "E": 7.79,
+      "shortboard": "moderate_shortboard(under_limit)",
+      "endToEndMin": 33.4
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 15.9,
+    "D1": 6.4,
+    "D2": 5.4,
+    "D3": 4.1,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 69.26,
+  "modelId": "gpt61-sol-max"
+}

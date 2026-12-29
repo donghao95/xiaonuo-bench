@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "stream-forge-GPT-6-Astra-20261227-223726-pack-202",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "stream-forge",
+  "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T22:37:26.233583+00:00",
+  "packId": "pack-20261228-063723-57fe9495",
+  "seedIndices": null,
+  "archiveSha256": "f411fb57d550c3ca93262fee4d816458e217da6b4bef1c0e9770e23a04c60825",
+  "sha256Matched": true,
+  "archiveSizeBytes": 373810,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/stream-forge-GPT-6-Astra-20261227-223726-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/137",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 44,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未向本次执行提供可核实的累计输入、输出及缓存词元计数；未访问其他运行或会话日志，全部统计保留 null，不作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 37.99,
+    "finalizedBreakdown": {
+      "core": 28.0,
+      "M1": 1.19,
+      "M2": 16.5,
+      "M3": 12.9,
+      "M4": 11.0,
+      "E": 9.99,
+      "shortboard": "severe_shortboard",
+      "endToEndMin": 11.2
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 15.4,
+    "D1": 6.1,
+    "D2": 5.3,
+    "D3": 4.0,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 53.39,
+  "modelId": "gpt6-astra-xhigh"
+}

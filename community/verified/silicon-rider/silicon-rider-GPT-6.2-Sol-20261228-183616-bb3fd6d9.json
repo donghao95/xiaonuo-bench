@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.2-Sol-20261228-183616-bb3fd6d9",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "silicon-rider",
+  "suiteName": "硅基骑手 · 动态外卖调度",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T18:36:16.567771+00:00",
+  "packId": "bb3fd6d9427e",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveSha256": "b44b215d7bb8c554d223d78ac97e7a817f8b5a63da24041bea20a7a2b114a74e",
+  "sha256Matched": true,
+  "archiveSizeBytes": 6572276,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.2-Sol-20261228-183616-bb3fd6d9.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/170",
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 24,
+    "sessionLogCount": 6,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.3-astra",
+      "effort=high",
+      "gpt-6.2-sol",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供可准确归属本分局的累计词元消耗统计，故各项保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 64.04,
+    "finalizedBreakdown": {
+      "A": 29.95,
+      "B1": 5.0,
+      "B2": 5.68,
+      "C1": 9.0,
+      "C2": 8.0,
+      "C3": 6.41,
+      "profit": 676.2,
+      "endToEndMin": 17.8
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 25.0,
+    "D1": 8.33,
+    "D2": 9.0,
+    "D3": 7.67,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 89.04,
+  "modelId": "gpt62-sol-max"
+}

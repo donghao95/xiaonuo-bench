@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6.1-Sol-20261228-144321-ec5a8e19",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T14:43:21.578898+00:00",
+  "packId": "ec5a8e190847",
+  "seedIndices": null,
+  "archiveSha256": "1f0a52b76300aad667bbb04659b56936634f226fcbda877ed925dc04c989dc76",
+  "sha256Matched": true,
+  "archiveSizeBytes": 4937678,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6.1-Sol-20261228-144321-ec5a8e19.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/152",
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 37,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮开发累计输入、输出、缓存及总词元的准确统计；按规则全部保留 null，不以估算值或单次上下文长度代替累计用量。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 58.54,
+    "finalizedBreakdown": {
+      "A": 26.75,
+      "B1": 4.46,
+      "B2": 7.6,
+      "C1": 4.15,
+      "C2": 7.98,
+      "C3": 7.6,
+      "firstPaintMs": 292.8,
+      "endToEndMin": 27.5
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 24.5,
+    "D1": 8.7,
+    "D2": 7.5,
+    "D3": 8.3,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 83.04,
+  "modelId": "gpt61-sol-max"
+}

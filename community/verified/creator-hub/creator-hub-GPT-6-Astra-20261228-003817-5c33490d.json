@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6-Astra-20261228-003817-5c33490d",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T00:38:17.893477+00:00",
+  "packId": "5c33490d9874",
+  "seedIndices": null,
+  "archiveSha256": "ba553e9d1c1ad1aefab398ae1625cb46eef356f7939423801e5ff4c4d9b4ab48",
+  "sha256Matched": true,
+  "archiveSizeBytes": 3115197,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6-Astra-20261228-003817-5c33490d.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/145",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 37,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境未提供本轮开发可核实的准确累计词元统计，故各项保留 null；未使用估算或猜测数值。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 53.68,
+    "finalizedBreakdown": {
+      "A": 20.78,
+      "B1": 3.46,
+      "B2": 6.93,
+      "C1": 6.51,
+      "C2": 8.0,
+      "C3": 8.0,
+      "firstPaintMs": 268.2,
+      "endToEndMin": 23.1
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 25.0,
+    "D1": 9.0,
+    "D2": 7.6,
+    "D3": 8.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 78.68,
+  "modelId": "gpt6-astra-max"
+}

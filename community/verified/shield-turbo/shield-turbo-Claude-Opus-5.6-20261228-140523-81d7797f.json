@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-Claude-Opus-5.6-20261228-140523-81d7797f",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "Claude Opus 5.6 (XHigh)",
+  "effort": "xhigh",
+  "harness": "claude",
+  "resolvedModel": "claude-opus-5-6",
+  "provider": "native/anthropic-official",
+  "identityDeclared": true,
+  "contributor": "donghao95",
+  "contributorUrl": "https://github.com/donghao95",
+  "submittedAt": "2026-12-28T14:05:23.446626+00:00",
+  "packId": "81d7797f10df",
+  "seedIndices": null,
+  "archiveSha256": "8146d49743f246f7426865879a83ac3e047e2ba9ff5e153b5459a854160981d5",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1399264,
+  "archiveUrl": "https://github.com/donghao95/xiaonuo-bench/releases/download/community-packs/shield-turbo-Claude-Opus-5.6-20261228-140523-81d7797f.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/151",
+  "note": "Claude Code CLI 2.1.358 原生登录，经 hbus 0.2.15 派发（hbus 模型别名 opus，会话日志实录模型为 claude-opus-5-6、effort 为 xhigh）。Claude Code 默认会自动加载 AGENTS.md 全文（含第 2 节评委细则），本局已用 claudeMdExcludes 屏蔽，选手只读第 1–83 行；此前一局因该自动加载在改动代码前即中止作废，未提交。start_run.py 不接受含空格的标识，运行名为 Claude-Opus-5.6-xhigh。会话日志在官方脱敏之外，另行替换了贡献者的邮箱、姓名和账号 UUID，其余内容未改。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 64,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": 98,
+      "output_tokens": 287715,
+      "total_tokens": 10342176,
+      "cache_read_tokens": 9495365,
+      "cache_write_tokens": 558998,
+      "source": "self_report",
+      "note": "由本局会话日志逐条 usage 按消息 id 去重后累加得到（49 条助手消息，单一会话，无子代理）。input_tokens 仅为未命中缓存的输入；total_tokens 为四项之和。统计截至填写本文件之前，不含其后的清理、打包与汇报步骤，因此略低于全局实际值。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 58.0,
+    "finalizedBreakdown": {
+      "A": 30.09,
+      "B1": 5.0,
+      "B2": 0.91,
+      "C1": 10.0,
+      "C2": 9.0,
+      "C3": 3.0,
+      "speedup": 1160.3,
+      "endToEndMin": 62.2
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 28.8,
+    "D1": 10.8,
+    "D2": 9.3,
+    "D3": 8.7,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 86.8,
+  "modelId": "claude-opus56-xhigh"
+}

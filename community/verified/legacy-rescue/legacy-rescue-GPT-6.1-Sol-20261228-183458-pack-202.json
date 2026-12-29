@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "legacy-rescue-GPT-6.1-Sol-20261228-183458-pack-202",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "legacy-rescue",
+  "suiteName": "遗留救火 · 复杂暗病排障",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T18:34:58.224415+00:00",
+  "packId": "pack-20261228-183448-8de78c",
+  "seedIndices": null,
+  "archiveSha256": "618f9b3cfb0cd37764079593194422993e8703072cd4430915cbb20c5fbb2aef",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1644344,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/legacy-rescue-GPT-6.1-Sol-20261228-183458-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/169",
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 102,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境未提供本局准确累计输入、输出及缓存读写词元统计，无法可靠取得，按规则全部保留 null，未估算或猜测。运行标识 <MODEL_REDACTED>。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 61.42,
+    "finalizedBreakdown": {
+      "A": 51.42,
+      "A1": 36.78,
+      "A2": 14.64,
+      "B": 0.0,
+      "C": 5.61,
+      "C1": 0.21,
+      "C2": 5.4,
+      "T": 4.39,
+      "penaltyFactor": 1.0,
+      "elapsedMin": 35.23,
+      "audit": "通过"
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 14.6,
+    "D1": 5.6,
+    "D2": 5.1,
+    "D3": 3.9,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 76.02,
+  "modelId": "gpt61-sol-max"
+}

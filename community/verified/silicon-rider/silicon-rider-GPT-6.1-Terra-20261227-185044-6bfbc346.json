@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.1-Terra-20261227-185044-6bfbc346",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "silicon-rider",
+  "suiteName": "硅基骑手 · 动态外卖调度",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra (Medium)",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T18:50:44.153610+00:00",
+  "packId": "6bfbc3469178",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveSha256": "de256095996e090fa17119267dd5aca3c6ce6edfb72386144ac567c2cdaeec54",
+  "sha256Matched": true,
+  "archiveSizeBytes": 950583,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.1-Terra-20261227-185044-6bfbc346.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/106",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 24,
+    "sessionLogCount": 6,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=medium",
+      "gpt-6.1-terra"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境无法获取本局准确累计词元统计。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 51.78,
+    "finalizedBreakdown": {
+      "A": 17.61,
+      "B1": 5.0,
+      "B2": 9.62,
+      "C1": 9.0,
+      "C2": 8.0,
+      "C3": 2.56,
+      "profit": 352.3,
+      "endToEndMin": 8.7
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 13.67,
+    "D1": 6.0,
+    "D2": 2.0,
+    "D3": 5.67,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 65.45,
+  "modelId": "gpt61-terra-medium"
+}

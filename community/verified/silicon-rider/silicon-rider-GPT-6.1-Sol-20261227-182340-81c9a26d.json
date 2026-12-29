@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.1-Sol-20261227-182340-81c9a26d",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "silicon-rider",
+  "suiteName": "硅基骑手 · 动态外卖调度",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol (Medium)",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T18:23:40.972109+00:00",
+  "packId": "81c9a26d3ebc",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveSha256": "380e7c33d2a3c2944b756bf2825c78b3b3b3a77b9f5b7fe49bf017fbf5dc12d2",
+  "sha256Matched": true,
+  "archiveSizeBytes": 354674,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.1-Sol-20261227-182340-81c9a26d.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/95",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 24,
+    "sessionLogCount": 6,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=medium"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境未提供本局准确累计词元用量，所有数值保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 24.79,
+    "finalizedBreakdown": {
+      "A": 1.7,
+      "B1": 0.57,
+      "B2": 1.13,
+      "C1": 9.0,
+      "C2": 8.0,
+      "C3": 4.39,
+      "profit": 34.1,
+      "endToEndMin": 0.8
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 1.67,
+    "D1": 1.33,
+    "D2": 0.0,
+    "D3": 0.33,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 26.46,
+  "modelId": "gpt61-sol-medium"
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.1-Sol-20261228-172015-2ce4c45b",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T17:20:15.281962+00:00",
+  "packId": "2ce4c45bed51",
+  "seedIndices": null,
+  "archiveSha256": "58a67c11995b9c1415a21c29db35d6e3c61701c04312aeebdcfff6e422def9f8",
+  "sha256Matched": true,
+  "archiveSizeBytes": 897153,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.1-Sol-20261228-172015-2ce4c45b.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/163",
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 62,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本局准确累计输入、输出、总量及缓存读写词元统计；按规则保留 null，未猜测、估算或读取外部会话日志。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 34.76,
+    "finalizedBreakdown": {
+      "A": 12.03,
+      "B1": 3.1,
+      "B2": 0.73,
+      "C1": 8.7,
+      "C2": 7.2,
+      "C3": 3.0,
+      "speedup": 58.0,
+      "endToEndMin": 24.8
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 25.7,
+    "D1": 9.4,
+    "D2": 8.9,
+    "D3": 7.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 60.46,
+  "modelId": "gpt61-sol-max"
+}

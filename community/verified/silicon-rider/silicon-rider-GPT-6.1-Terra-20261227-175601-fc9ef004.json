@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6.1-Terra-20261227-175601-fc9ef004",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "silicon-rider",
+  "suiteName": "硅基骑手 · 动态外卖调度",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra (High)",
+  "effort": "high",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T17:56:01.227639+00:00",
+  "packId": "fc9ef004a8d7",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveSha256": "0661e0adcfc8f108927832e949c139b01e97e34834ae9fc04aaf1feb33fb8441",
+  "sha256Matched": true,
+  "archiveSizeBytes": 996120,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6.1-Terra-20261227-175601-fc9ef004.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/82",
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 23,
+    "sessionLogCount": 5,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=low",
+      "effort=high"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境无法取得每局准确累计词元统计，故保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 53.62,
+    "finalizedBreakdown": {
+      "A": 20.74,
+      "B1": 5.0,
+      "B2": 8.28,
+      "C1": 8.4,
+      "C2": 8.0,
+      "C3": 3.19,
+      "profit": 414.9,
+      "endToEndMin": 11.4
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 16.33,
+    "D1": 7.0,
+    "D2": 3.0,
+    "D3": 6.33,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 69.95,
+  "modelId": "gpt61-terra-high"
+}

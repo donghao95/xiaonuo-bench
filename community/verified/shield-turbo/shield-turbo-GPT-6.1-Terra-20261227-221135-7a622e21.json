@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.1-Terra-20261227-221135-7a622e21",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T22:11:36.052585+00:00",
+  "packId": "7a622e21b551",
+  "seedIndices": null,
+  "archiveSha256": "184cceb973c6bdd60ee5455dfcf982df471be2a5cf5b69f81dc914619fef1532",
+  "sha256Matched": true,
+  "archiveSizeBytes": 316221,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.1-Terra-20261227-221135-7a622e21.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/133",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 52,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮准确累计词元统计，故保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 27.31,
+    "finalizedBreakdown": {
+      "A": 9.01,
+      "B1": 4.63,
+      "B2": 0.39,
+      "C1": 7.8,
+      "C2": 5.48,
+      "C3": 0.0,
+      "speedup": 3.5,
+      "endToEndMin": 3.7
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 16.1,
+    "D1": 5.0,
+    "D2": 6.0,
+    "D3": 5.1,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 43.41,
+  "modelId": "gpt61-terra-xhigh"
+}

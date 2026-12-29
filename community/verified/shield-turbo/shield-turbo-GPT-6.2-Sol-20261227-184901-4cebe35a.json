@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.2-Sol-20261227-184901-4cebe35a",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol (Medium)",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T18:49:01.946321+00:00",
+  "packId": "4cebe35a0a47",
+  "seedIndices": null,
+  "archiveSha256": "c7c3287d9b3fc4df4b63c7dd3055c711dc20d20b99ea2521f90cd3383b8e0b22",
+  "sha256Matched": true,
+  "archiveSizeBytes": 314456,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.2-Sol-20261227-184901-4cebe35a.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/104",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 52,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.2-sol",
+      "effort=medium"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境未提供可获取的本局准确累计词元统计，保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 41.04,
+    "finalizedBreakdown": {
+      "A": 14.54,
+      "B1": 5.0,
+      "B2": 1.47,
+      "C1": 10.0,
+      "C2": 9.0,
+      "C3": 1.03,
+      "speedup": 23.1,
+      "endToEndMin": 4.4
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 18.2,
+    "D1": 6.5,
+    "D2": 6.3,
+    "D3": 5.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 59.24,
+  "modelId": "gpt62-sol-medium"
+}

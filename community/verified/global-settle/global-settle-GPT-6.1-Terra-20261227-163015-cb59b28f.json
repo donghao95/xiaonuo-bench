@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "global-settle-GPT-6.1-Terra-20261227-163015-cb59b28f",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "global-settle",
+  "suiteName": "多国清结算与全球财资",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra (Low)",
+  "effort": "low",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T16:30:15.873828+00:00",
+  "packId": "cb59b28f8c18",
+  "seedIndices": null,
+  "archiveSha256": "abdaad46ad04203635331823e3a7053ee8c6917890ee4d89f728b6821061558e",
+  "sha256Matched": true,
+  "archiveSizeBytes": 294309,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/global-settle-GPT-6.1-Terra-20261227-163015-cb59b28f.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/79",
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 21,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=low"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本局累计词元统计，无法准确取得，保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 25.61,
+    "finalizedBreakdown": {
+      "A": 7.75,
+      "B1": 2.58,
+      "B2": 3.88,
+      "C1": 9.0,
+      "C2": 0.0,
+      "C3": 2.4,
+      "stressSec": 26.2,
+      "endToEndMin": 8.5
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 17.1,
+    "D1": 5.8,
+    "D2": 5.5,
+    "D3": 5.8,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 42.71,
+  "modelId": "gpt61-terra-low"
+}

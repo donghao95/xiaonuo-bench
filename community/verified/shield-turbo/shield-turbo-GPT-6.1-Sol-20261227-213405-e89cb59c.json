@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "shield-turbo-GPT-6.1-Sol-20261227-213405-e89cb59c",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "shield-turbo",
+  "suiteName": "疾风铁盾 · 性能压榨与安全加固",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T21:34:05.153362+00:00",
+  "packId": "e89cb59c083d",
+  "seedIndices": null,
+  "archiveSha256": "0b64a6e6135b86be0ee2b0643a9700ffca8c609dea426695763531ec0597ce6d",
+  "sha256Matched": true,
+  "archiveSizeBytes": 667458,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/shield-turbo-GPT-6.1-Sol-20261227-213405-e89cb59c.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/128",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 56,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本局可核验的准确累计词元统计；所有用量字段按规则保留 null，未估算或猜测。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 39.21,
+    "finalizedBreakdown": {
+      "A": 13.32,
+      "B1": 3.96,
+      "B2": 1.23,
+      "C1": 8.7,
+      "C2": 9.0,
+      "C3": 3.0,
+      "speedup": 86.7,
+      "endToEndMin": 18.8
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 24.6,
+    "D1": 8.7,
+    "D2": 8.6,
+    "D3": 7.3,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 63.81,
+  "modelId": "gpt61-sol-xhigh"
+}

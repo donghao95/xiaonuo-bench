@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "global-settle-GPT-6.1-Terra-20261227-222600-55fd4843",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "global-settle",
+  "suiteName": "多国清结算与全球财资",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Terra (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-terra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T22:26:00.911456+00:00",
+  "packId": "55fd4843e655",
+  "seedIndices": null,
+  "archiveSha256": "beb037bc51c9d01cdfb2fc27ec2932126601f734ee7479ba148e82d286333f0e",
+  "sha256Matched": true,
+  "archiveSizeBytes": 446323,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/global-settle-GPT-6.1-Terra-20261227-222600-55fd4843.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/135",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 20,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-terra",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供准确的三轮累计词元统计。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 45.33,
+    "finalizedBreakdown": {
+      "A": 13.0,
+      "B1": 4.33,
+      "B2": 6.5,
+      "C1": 9.0,
+      "C2": 4.5,
+      "C3": 8.0,
+      "stressSec": 23.1,
+      "endToEndMin": 14.2
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 19.3,
+    "D1": 6.9,
+    "D2": 6.5,
+    "D3": 5.9,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 64.63,
+  "modelId": "gpt61-terra-xhigh"
+}

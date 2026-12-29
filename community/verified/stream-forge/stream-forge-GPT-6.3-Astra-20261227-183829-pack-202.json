@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "stream-forge-GPT-6.3-Astra-20261227-183829-pack-202",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "stream-forge",
+  "suiteName": "流铸中枢 · 异构数据摄取与异步处理",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.3 Astra (Medium)",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.3-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T18:38:29.553789+00:00",
+  "packId": "pack-20261228-023826-54371c44",
+  "seedIndices": null,
+  "archiveSha256": "70a39f8f82416fc5e80445070c44801aa4ba16dee4c3be0968866cb17c98d76b",
+  "sha256Matched": true,
+  "archiveSizeBytes": 251205,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/stream-forge-GPT-6.3-Astra-20261227-183829-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/100",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 44,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.3-astra",
+      "effort=medium"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮准确累计输入、输出及缓存词元统计，所有词元数保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 64.53,
+    "finalizedBreakdown": {
+      "core": 46.04,
+      "M1": 10.03,
+      "M2": 13.8,
+      "M3": 11.21,
+      "M4": 11.0,
+      "E": 18.49,
+      "shortboard": "moderate_shortboard(under_limit)",
+      "endToEndMin": 5.8
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 16.3,
+    "D1": 6.5,
+    "D2": 5.7,
+    "D3": 4.1,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 80.83,
+  "modelId": "chatgpt63astra-medium"
+}

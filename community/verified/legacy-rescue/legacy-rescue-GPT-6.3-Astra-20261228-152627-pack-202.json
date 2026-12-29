@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "legacy-rescue-GPT-6.3-Astra-20261228-152627-pack-202",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "legacy-rescue",
+  "suiteName": "遗留救火 · 复杂暗病排障",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.3 Astra (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.3-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T15:26:27.364947+00:00",
+  "packId": "pack-20261228-152619-f3ebbd",
+  "seedIndices": null,
+  "archiveSha256": "09d563d64b72a991a97ff5d1f8400444a27a5d73c70f384c340f7f94d12dba6d",
+  "sha256Matched": true,
+  "archiveSizeBytes": 2117431,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/legacy-rescue-GPT-6.3-Astra-20261228-152627-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/154",
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 100,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.3-astra",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本局准确累计输入、输出、总词元及缓存读写词元计数，五项均保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 69.14,
+    "finalizedBreakdown": {
+      "A": 56.04,
+      "A1": 40.24,
+      "A2": 15.8,
+      "B": 0.0,
+      "C": 9.18,
+      "C1": 3.18,
+      "C2": 6.0,
+      "T": 3.92,
+      "penaltyFactor": 1.0,
+      "elapsedMin": 42.7,
+      "audit": "通过"
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 17.6,
+    "D1": 6.6,
+    "D2": 5.6,
+    "D3": 5.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 86.74,
+  "modelId": "chatgpt63astra-max"
+}

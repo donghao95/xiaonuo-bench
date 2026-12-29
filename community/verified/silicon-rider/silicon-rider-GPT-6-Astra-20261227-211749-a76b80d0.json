@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "silicon-rider-GPT-6-Astra-20261227-211749-a76b80d0",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "silicon-rider",
+  "suiteName": "硅基骑手 · 动态外卖调度",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T21:17:49.523186+00:00",
+  "packId": "a76b80d01062",
+  "seedIndices": [
+    1,
+    2,
+    3
+  ],
+  "archiveSha256": "488d18c13815f221ea2c0bf94d2cc3a2672019c52c52dbc0241a563646ff4a04",
+  "sha256Matched": true,
+  "archiveSizeBytes": 2368024,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/silicon-rider-GPT-6-Astra-20261227-211749-a76b80d0.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/125",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 23,
+    "sessionLogCount": 5,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主环境未提供本局准确的累计词元消耗统计，数值保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 62.27,
+    "finalizedBreakdown": {
+      "A": 29.47,
+      "B1": 5.0,
+      "B2": 5.97,
+      "C1": 7.61,
+      "C2": 8.0,
+      "C3": 6.23,
+      "profit": 632.6,
+      "endToEndMin": 17.1
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 22.67,
+    "D1": 7.67,
+    "D2": 9.0,
+    "D3": 6.0,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 84.94,
+  "modelId": "gpt6-astra-xhigh"
+}

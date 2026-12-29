@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6.1-Sol-20261227-181254-03690296",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol (Medium)",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T18:12:54.457990+00:00",
+  "packId": "03690296c073",
+  "seedIndices": null,
+  "archiveSha256": "bd5df25186c707a607e05eb1e3515de9a4a5bf66098c856e9383d7ab58e439fc",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1671812,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6.1-Sol-20261227-181254-03690296.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/89",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 37,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=medium"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮准确累计词元统计，所有词元字段保留 null，未作估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 45.72,
+    "finalizedBreakdown": {
+      "A": 19.21,
+      "B1": 3.2,
+      "B2": 6.4,
+      "C1": 4.89,
+      "C2": 4.42,
+      "C3": 7.6,
+      "firstPaintMs": 109.7,
+      "endToEndMin": 4.0
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 18.3,
+    "D1": 6.7,
+    "D2": 6.4,
+    "D3": 5.2,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 64.02,
+  "modelId": "gpt61-sol-medium"
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "legacy-rescue-GPT-6.2-Sol-20261227-203943-pack-202",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "legacy-rescue",
+  "suiteName": "遗留救火 · 复杂暗病排障",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T20:39:43.370389+00:00",
+  "packId": "pack-20261227-203937-aec085",
+  "seedIndices": null,
+  "archiveSha256": "56f6177c1f0c58bbf19835668cb2ddbbe856ce12ec0e5f424b54083a2c41bbc4",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1479353,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/legacy-rescue-GPT-6.2-Sol-20261227-203943-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/120",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 97,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.2-sol",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主当前未提供可核实的本局累计输入、输出、总量及缓存读写词元统计接口，故如实保留 null，未估算或读取会话日志。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 67.17,
+    "finalizedBreakdown": {
+      "A": 52.74,
+      "A1": 38.1,
+      "A2": 14.64,
+      "B": 0.0,
+      "C": 9.48,
+      "C1": 3.48,
+      "C2": 6.0,
+      "T": 4.94,
+      "penaltyFactor": 1.0,
+      "elapsedMin": 25.05,
+      "audit": "通过"
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 16.2,
+    "D1": 6.5,
+    "D2": 5.2,
+    "D3": 4.5,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 83.37,
+  "modelId": "gpt62-sol-xhigh"
+}

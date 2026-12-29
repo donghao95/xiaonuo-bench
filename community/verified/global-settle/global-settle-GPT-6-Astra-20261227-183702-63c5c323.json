@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "global-settle-GPT-6-Astra-20261227-183702-63c5c323",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "global-settle",
+  "suiteName": "多国清结算与全球财资",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra (Medium)",
+  "effort": "medium",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T18:37:02.127114+00:00",
+  "packId": "63c5c323760f",
+  "seedIndices": null,
+  "archiveSha256": "9fe525519d2497f77177adc3fde5cdf6358abe30d20d61a797933e748dea61ad",
+  "sha256Matched": true,
+  "archiveSizeBytes": 179804,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/global-settle-GPT-6-Astra-20261227-183702-63c5c323.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/99",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 21,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=medium"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本局准确累计词元统计，保留 null，不猜测。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 20.33,
+    "finalizedBreakdown": {
+      "A": 8.5,
+      "B1": 2.83,
+      "B2": 4.25,
+      "C1": 3.15,
+      "C2": 0.0,
+      "C3": 1.6,
+      "stressSec": 25.9,
+      "endToEndMin": 3.1
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 10.5,
+    "D1": 2.8,
+    "D2": 3.2,
+    "D3": 4.5,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 30.83,
+  "modelId": "gpt6-astra-medium"
+}

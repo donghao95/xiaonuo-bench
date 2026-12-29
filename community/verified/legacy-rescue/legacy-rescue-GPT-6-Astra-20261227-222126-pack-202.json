@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "legacy-rescue-GPT-6-Astra-20261227-222126-pack-202",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "legacy-rescue",
+  "suiteName": "遗留救火 · 复杂暗病排障",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T22:21:26.862456+00:00",
+  "packId": "pack-20261227-222116-0db1d4",
+  "seedIndices": null,
+  "archiveSha256": "03551f5283e78b2b0f80f62c4801560687f4153dd46d13fd3fc0f85c6d38173b",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1789398,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/legacy-rescue-GPT-6-Astra-20261227-222126-pack-202.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/134",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 109,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未向当前会话提供准确累计输入、输出、总词元及缓存读写词元统计；无法从可用宿主信息取得准确累计值，按规则全部保留 null，未猜测或估算。运行标识 <MODEL_REDACTED>，run_id <MODEL_REDACTED>。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 61.1,
+    "finalizedBreakdown": {
+      "A": 52.49,
+      "A1": 35.49,
+      "A2": 17.0,
+      "B": 0.0,
+      "C": 3.78,
+      "C1": 0.0,
+      "C2": 3.78,
+      "T": 4.84,
+      "penaltyFactor": 1.0,
+      "elapsedMin": 28.97,
+      "audit": "通过"
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 16.3,
+    "D1": 6.3,
+    "D2": 5.4,
+    "D3": 4.6,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 77.4,
+  "modelId": "gpt6-astra-xhigh"
+}

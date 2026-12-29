@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "global-settle-GPT-6.2-Sol-20261228-002543-44faa5ee",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "global-settle",
+  "suiteName": "多国清结算与全球财资",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.2 Sol (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.2-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T00:25:43.950702+00:00",
+  "packId": "44faa5ee9ca6",
+  "seedIndices": null,
+  "archiveSha256": "cb452595b5c4d998f50153f16db373f13b927eaa41ec5088852322fa7def8cb6",
+  "sha256Matched": true,
+  "archiveSizeBytes": 1301903,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/global-settle-GPT-6.2-Sol-20261228-002543-44faa5ee.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/144",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 36,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.2-sol",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未向本次选手执行环境提供三轮累计输入、输出、缓存读写的准确词元统计，按规则全部保留 null，未进行估算。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 59.42,
+    "finalizedBreakdown": {
+      "A": 28.8,
+      "B1": 5.68,
+      "B2": 3.44,
+      "C1": 9.0,
+      "C2": 4.5,
+      "C3": 8.0,
+      "stressSec": 22.1,
+      "endToEndMin": 42.5
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 28.9,
+    "D1": 10.4,
+    "D2": 9.8,
+    "D3": 8.7,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 88.32,
+  "modelId": "gpt62-sol-max"
+}

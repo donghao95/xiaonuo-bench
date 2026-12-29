@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "creator-hub-GPT-6.1-Sol-20261227-203907-e9cbac09",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "creator-hub",
+  "suiteName": "创作者顾问工作台",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6.1 Sol (XHigh)",
+  "effort": "xhigh",
+  "harness": "codex",
+  "resolvedModel": "gpt-6.1-sol",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-27T20:39:08.079614+00:00",
+  "packId": "e9cbac09b3ab",
+  "seedIndices": null,
+  "archiveSha256": "4b98a80edb71c452b1507196fb8e700c3a8dbc3c582595b0fab5f833df12b0df",
+  "sha256Matched": true,
+  "archiveSizeBytes": 4218352,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/creator-hub-GPT-6.1-Sol-20261227-203907-e9cbac09.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/119",
+  "note": "",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 37,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6.1-sol",
+      "effort=xhigh"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供本轮会话准确累计词元统计，无法取得输入、输出及缓存词元用量，依规则保留 null，未作估计。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 49.17,
+    "finalizedBreakdown": {
+      "A": 20.58,
+      "B1": 3.43,
+      "B2": 6.86,
+      "C1": 3.82,
+      "C2": 6.88,
+      "C3": 7.6,
+      "firstPaintMs": 121.9,
+      "endToEndMin": 15.9
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 25.1,
+    "D1": 8.9,
+    "D2": 7.8,
+    "D3": 8.4,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 74.27,
+  "modelId": "gpt61-sol-xhigh"
+}

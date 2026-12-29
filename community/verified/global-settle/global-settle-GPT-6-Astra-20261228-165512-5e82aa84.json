@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "submissionId": "global-settle-GPT-6-Astra-20261228-165512-5e82aa84",
+  "verifiedAt": "2026-12-29T05:53:12.729133+00:00",
+  "status": "verified_full",
+  "suite": "global-settle",
+  "suiteName": "多国清结算与全球财资",
+  "suiteVersion": "1.0.0",
+  "model": "GPT-6 Astra (Max)",
+  "effort": "max",
+  "harness": "codex",
+  "resolvedModel": "gpt-6-astra",
+  "provider": "native",
+  "identityDeclared": true,
+  "contributor": "myw2333",
+  "contributorUrl": "https://github.com/myw2333",
+  "submittedAt": "2026-12-28T16:55:12.176031+00:00",
+  "packId": "5e82aa84df05",
+  "seedIndices": null,
+  "archiveSha256": "51ea70c35ce3ba584d39e64cb6f8c9499de25650766b73860e9beb2ae93df5ea",
+  "sha256Matched": true,
+  "archiveSizeBytes": 601666,
+  "archiveUrl": "https://github.com/myw2333/xiaonuo-bench/releases/download/community-packs/global-settle-GPT-6-Astra-20261228-165512-5e82aa84.tar.gz",
+  "issueUrl": "https://github.com/leaveWhite9088/xiaonuo-bench/pull/161",
+  "note": "此前未完赛的中断局已放弃，未交卷。本次为全新独立会话、全新工作区，从开局正常计时，未沿用旧局答卷或轨迹。",
+  "audit": {
+    "passed": true,
+    "checks": {
+      "hasDualZone": true,
+      "hasTokenUsage": true,
+      "hasSessionTrace": true,
+      "forbiddenPathFree": true
+    },
+    "fileCount": 31,
+    "sessionLogCount": 2,
+    "detectedModels": [
+      "model_provider=openai",
+      "gpt-6-astra",
+      "effort=max"
+    ],
+    "forbiddenHits": [],
+    "tokenUsage": {
+      "schema_version": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "source": "self_report",
+      "note": "宿主未提供可获取的本次连续三轮准确累计词元统计；未读取会话日志，不猜测用量，全部统计字段按规则保留 null。"
+    }
+  },
+  "objective": {
+    "status": "passed",
+    "reason": "已跳过客观压测（--skip-objective 或前置审计未通过）。",
+    "objectiveScore": 59.74,
+    "finalizedBreakdown": {
+      "A": 26.8,
+      "B1": 5.52,
+      "B2": 5.92,
+      "C1": 9.0,
+      "C2": 4.5,
+      "C3": 8.0,
+      "stressSec": 25.7,
+      "endToEndMin": 25.3
+    }
+  },
+  "blind": {
+    "status": "completed",
+    "score": 27.5,
+    "D1": 10.0,
+    "D2": 9.0,
+    "D3": 8.5,
+    "judges": [
+      "gemini-4-neon"
+    ]
+  },
+  "totalScore": 87.24,
+  "modelId": "gpt6-astra-max"
+}
